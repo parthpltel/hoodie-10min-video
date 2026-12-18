@@ -1,0 +1,117 @@
+name: Render 10-Min 16:9 Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = render complete 10-min 1080p MP4 | qa = capture 8-chapter QA sheet only"
+        required: true
+        default: "full"
+        type: choice
+        options:
+          - full
+          - qa
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist-bundle
+          path: dist/
+
+  qa-preview:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist-bundle
+          path: dist/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pillow
+      - run: python -m playwright install chromium --with-deps
+      - name: Capture 8-chapter QA contact sheet
+        run: |
+          python -m http.server 4196 --directory dist &
+          SRV_PID=$!
+          sleep 2
+          python scripts/render_shard.py --url http://127.0.0.1:4196 --qa-only --width 1920 --height 1080 --out-dir work/qa
+          kill $SRV_PID || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-preview
+          path: work/qa/
+
+  render-shards:
+    needs: qa-preview
+    if: ${{ github.event_name == 'push' || inputs.mode == 'full' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist-bundle
+          path: dist/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pillow
+      - run: python -m playwright install chromium --with-deps
+      - name: Render shard ${{ matrix.shard }}/8
+        run: |
+          python -m http.server 4196 --directory dist &
+          SRV_PID=$!
+          sleep 2
+          python scripts/render_shard.py \
+            --url http://127.0.0.1:4196 \
+            --fps 30 --width 1920 --height 1080 \
+            --shard ${{ matrix.shard }} --total-shards 8 \
+            --out work/chunks/chunk_0${{ matrix.shard }}.mp4
+          kill $SRV_PID || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.shard }}
+          path: work/chunks/chunk_0${{ matrix.shard }}.mp4
+
+  assemble:
+    needs: render-shards
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: work/chunks/
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate 10-min SFX & ambient bed
+        run: python scripts/make_audio_bed.py
+      - name: Stitch shards and master audio (-14 LUFS)
+        run: |
+          python scripts/assemble_final.py --chunks-dir work/chunks --audio work/audio/voice.mp3 --sfx work/audio/sfx_mix.wav --out work/final_10min_1080p.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 work/final_10min_1080p.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-10min-1080p-video
+          path: work/final_10min_1080p.mp4

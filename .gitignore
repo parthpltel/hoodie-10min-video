@@ -1,0 +1,10 @@
+node_modules/
+dist/
+work/_frames/
+work/chunks/
+work/qa/
+work/audio/_chapters/
+work/audio/sfx_mix.wav
+work/final*.mp4
+work/final*.jpg
+.DS_Store

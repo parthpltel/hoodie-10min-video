@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0d1321;
+  font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#ui-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+#chapter-pill {
+  position: absolute;
+  top: 34px;
+  left: 44px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.86);
+  border: 3px solid #93c5fd;
+  color: #f8fafc;
+  font-family: 'Fredoka', 'Nunito', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+
+#progress-track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #60a5fa, #ffe500);
+}
+
+#caption-wrap {
+  position: absolute;
+  bottom: 42px;
+  left: 180px;
+  right: 180px;
+  text-align: center;
+}
+
+#caption-text {
+  display: inline-block;
+  padding: 10px 28px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.72);
+  font-family: 'Fredoka', 'Nunito', sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  text-shadow:
+    -3px -3px 0 #111827,
+     3px -3px 0 #111827,
+    -3px  3px 0 #111827,
+     3px  3px 0 #111827,
+     0px  5px 12px rgba(0, 0, 0, 0.75);
+}
+
+#caption-text .word {
+  display: inline-block;
+  margin: 0 7px;
+}
+
+#caption-text .word.active {
+  color: #ffe500;
+  transform: scale(1.08);
+}

@@ -1,0 +1,7742 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "duration_sec": 571.462,
+  "word_count": 1537,
+  "words": [
+    {
+      "word": "Ever",
+      "start": 0.1,
+      "end": 0.375
+    },
+    {
+      "word": "wonder",
+      "start": 0.388,
+      "end": 0.613
+    },
+    {
+      "word": "why",
+      "start": 0.625,
+      "end": 0.762
+    },
+    {
+      "word": "you",
+      "start": 0.775,
+      "end": 0.9
+    },
+    {
+      "word": "can",
+      "start": 0.912,
+      "end": 1.012
+    },
+    {
+      "word": "be",
+      "start": 1.025,
+      "end": 1.125
+    },
+    {
+      "word": "dead",
+      "start": 1.137,
+      "end": 1.387
+    },
+    {
+      "word": "serious",
+      "start": 1.4,
+      "end": 1.862
+    },
+    {
+      "word": "about",
+      "start": 1.875,
+      "end": 2.138
+    },
+    {
+      "word": "changing",
+      "start": 2.15,
+      "end": 2.55
+    },
+    {
+      "word": "your",
+      "start": 2.562,
+      "end": 2.675
+    },
+    {
+      "word": "life",
+      "start": 2.688,
+      "end": 3.0
+    },
+    {
+      "word": "on",
+      "start": 3.013,
+      "end": 3.1
+    },
+    {
+      "word": "Sunday",
+      "start": 3.112,
+      "end": 3.438
+    },
+    {
+      "word": "night",
+      "start": 3.45,
+      "end": 3.738
+    },
+    {
+      "word": "yet",
+      "start": 4.112,
+      "end": 4.2
+    },
+    {
+      "word": "by",
+      "start": 4.213,
+      "end": 4.35
+    },
+    {
+      "word": "Monday",
+      "start": 4.362,
+      "end": 4.688
+    },
+    {
+      "word": "morning",
+      "start": 4.7,
+      "end": 5.013
+    },
+    {
+      "word": "your",
+      "start": 5.025,
+      "end": 5.213
+    },
+    {
+      "word": "own",
+      "start": 5.237,
+      "end": 5.388
+    },
+    {
+      "word": "brain",
+      "start": 5.4,
+      "end": 5.688
+    },
+    {
+      "word": "quietly",
+      "start": 5.7,
+      "end": 6.175
+    },
+    {
+      "word": "turns",
+      "start": 6.188,
+      "end": 6.487
+    },
+    {
+      "word": "against",
+      "start": 6.5,
+      "end": 6.825
+    },
+    {
+      "word": "you",
+      "start": 6.838,
+      "end": 6.988
+    },
+    {
+      "word": "You",
+      "start": 7.35,
+      "end": 7.525
+    },
+    {
+      "word": "set",
+      "start": 7.537,
+      "end": 7.725
+    },
+    {
+      "word": "the",
+      "start": 7.737,
+      "end": 7.812
+    },
+    {
+      "word": "alarm",
+      "start": 7.825,
+      "end": 8.175
+    },
+    {
+      "word": "early",
+      "start": 8.2,
+      "end": 8.537
+    },
+    {
+      "word": "You",
+      "start": 8.9,
+      "end": 9.088
+    },
+    {
+      "word": "lay",
+      "start": 9.1,
+      "end": 9.25
+    },
+    {
+      "word": "out",
+      "start": 9.262,
+      "end": 9.375
+    },
+    {
+      "word": "your",
+      "start": 9.387,
+      "end": 9.475
+    },
+    {
+      "word": "notebook",
+      "start": 9.488,
+      "end": 9.975
+    },
+    {
+      "word": "You",
+      "start": 10.338,
+      "end": 10.513
+    },
+    {
+      "word": "promise",
+      "start": 10.525,
+      "end": 10.912
+    },
+    {
+      "word": "yourself",
+      "start": 10.925,
+      "end": 11.363
+    },
+    {
+      "word": "zero",
+      "start": 11.375,
+      "end": 11.675
+    },
+    {
+      "word": "distractions",
+      "start": 11.688,
+      "end": 12.363
+    },
+    {
+      "word": "until",
+      "start": 12.375,
+      "end": 12.662
+    },
+    {
+      "word": "lunchtime",
+      "start": 12.675,
+      "end": 13.25
+    },
+    {
+      "word": "Five",
+      "start": 13.613,
+      "end": 13.925
+    },
+    {
+      "word": "hours",
+      "start": 13.938,
+      "end": 14.213
+    },
+    {
+      "word": "later",
+      "start": 14.225,
+      "end": 14.55
+    },
+    {
+      "word": "you",
+      "start": 14.812,
+      "end": 14.9
+    },
+    {
+      "word": "are",
+      "start": 14.912,
+      "end": 15.012
+    },
+    {
+      "word": "exhausted",
+      "start": 15.025,
+      "end": 15.625
+    },
+    {
+      "word": "behind",
+      "start": 15.963,
+      "end": 16.4
+    },
+    {
+      "word": "schedule",
+      "start": 16.413,
+      "end": 16.888
+    },
+    {
+      "word": "staring",
+      "start": 17.188,
+      "end": 17.538
+    },
+    {
+      "word": "blankly",
+      "start": 17.55,
+      "end": 18.012
+    },
+    {
+      "word": "at",
+      "start": 18.025,
+      "end": 18.1
+    },
+    {
+      "word": "fifteen",
+      "start": 18.113,
+      "end": 18.637
+    },
+    {
+      "word": "open",
+      "start": 18.65,
+      "end": 18.887
+    },
+    {
+      "word": "browser",
+      "start": 18.9,
+      "end": 19.3
+    },
+    {
+      "word": "tabs",
+      "start": 19.312,
+      "end": 19.75
+    },
+    {
+      "word": "wondering",
+      "start": 20.05,
+      "end": 20.375
+    },
+    {
+      "word": "where",
+      "start": 20.387,
+      "end": 20.512
+    },
+    {
+      "word": "the",
+      "start": 20.525,
+      "end": 20.6
+    },
+    {
+      "word": "entire",
+      "start": 20.613,
+      "end": 21.125
+    },
+    {
+      "word": "morning",
+      "start": 21.137,
+      "end": 21.425
+    },
+    {
+      "word": "vanished",
+      "start": 21.438,
+      "end": 21.887
+    },
+    {
+      "word": "Here",
+      "start": 22.25,
+      "end": 22.45
+    },
+    {
+      "word": "is",
+      "start": 22.462,
+      "end": 22.537
+    },
+    {
+      "word": "the",
+      "start": 22.55,
+      "end": 22.637
+    },
+    {
+      "word": "uncomfortable",
+      "start": 22.65,
+      "end": 23.375
+    },
+    {
+      "word": "truth",
+      "start": 23.387,
+      "end": 23.812
+    },
+    {
+      "word": "you",
+      "start": 24.15,
+      "end": 24.237
+    },
+    {
+      "word": "are",
+      "start": 24.25,
+      "end": 24.363
+    },
+    {
+      "word": "not",
+      "start": 24.375,
+      "end": 24.613
+    },
+    {
+      "word": "lazy",
+      "start": 24.625,
+      "end": 25.113
+    },
+    {
+      "word": "broken",
+      "start": 25.363,
+      "end": 25.825
+    },
+    {
+      "word": "or",
+      "start": 26.1,
+      "end": 26.163
+    },
+    {
+      "word": "lacking",
+      "start": 26.175,
+      "end": 26.525
+    },
+    {
+      "word": "discipline",
+      "start": 26.538,
+      "end": 27.013
+    },
+    {
+      "word": "You",
+      "start": 27.375,
+      "end": 27.55
+    },
+    {
+      "word": "are",
+      "start": 27.562,
+      "end": 27.65
+    },
+    {
+      "word": "battling",
+      "start": 27.663,
+      "end": 28.062
+    },
+    {
+      "word": "seven",
+      "start": 28.075,
+      "end": 28.412
+    },
+    {
+      "word": "hidden",
+      "start": 28.425,
+      "end": 28.7
+    },
+    {
+      "word": "neurological",
+      "start": 28.712,
+      "end": 29.438
+    },
+    {
+      "word": "traps",
+      "start": 29.45,
+      "end": 29.825
+    },
+    {
+      "word": "running",
+      "start": 29.837,
+      "end": 30.087
+    },
+    {
+      "word": "silently",
+      "start": 30.1,
+      "end": 30.625
+    },
+    {
+      "word": "on",
+      "start": 30.637,
+      "end": 30.762
+    },
+    {
+      "word": "autopilot",
+      "start": 30.775,
+      "end": 31.412
+    },
+    {
+      "word": "inside",
+      "start": 31.438,
+      "end": 31.875
+    },
+    {
+      "word": "your",
+      "start": 31.887,
+      "end": 31.962
+    },
+    {
+      "word": "skull",
+      "start": 31.975,
+      "end": 32.337
+    },
+    {
+      "word": "every",
+      "start": 32.35,
+      "end": 32.538
+    },
+    {
+      "word": "single",
+      "start": 32.55,
+      "end": 32.875
+    },
+    {
+      "word": "day",
+      "start": 32.888,
+      "end": 33.125
+    },
+    {
+      "word": "Each",
+      "start": 33.487,
+      "end": 33.762
+    },
+    {
+      "word": "trap",
+      "start": 33.775,
+      "end": 34.062
+    },
+    {
+      "word": "triggers",
+      "start": 34.075,
+      "end": 34.425
+    },
+    {
+      "word": "the",
+      "start": 34.438,
+      "end": 34.525
+    },
+    {
+      "word": "next",
+      "start": 34.538,
+      "end": 34.863
+    },
+    {
+      "word": "one",
+      "start": 34.875,
+      "end": 35.025
+    },
+    {
+      "word": "like",
+      "start": 35.038,
+      "end": 35.225
+    },
+    {
+      "word": "dominoes",
+      "start": 35.237,
+      "end": 35.762
+    },
+    {
+      "word": "falling",
+      "start": 35.775,
+      "end": 36.125
+    },
+    {
+      "word": "down",
+      "start": 36.138,
+      "end": 36.312
+    },
+    {
+      "word": "a",
+      "start": 36.325,
+      "end": 36.35
+    },
+    {
+      "word": "staircase",
+      "start": 36.362,
+      "end": 37.075
+    },
+    {
+      "word": "By",
+      "start": 37.438,
+      "end": 37.6
+    },
+    {
+      "word": "the",
+      "start": 37.612,
+      "end": 37.7
+    },
+    {
+      "word": "time",
+      "start": 37.712,
+      "end": 37.962
+    },
+    {
+      "word": "we",
+      "start": 37.975,
+      "end": 38.1
+    },
+    {
+      "word": "reach",
+      "start": 38.112,
+      "end": 38.35
+    },
+    {
+      "word": "number",
+      "start": 38.362,
+      "end": 38.662
+    },
+    {
+      "word": "seven",
+      "start": 38.675,
+      "end": 39.075
+    },
+    {
+      "word": "you",
+      "start": 39.288,
+      "end": 39.363
+    },
+    {
+      "word": "will",
+      "start": 39.375,
+      "end": 39.475
+    },
+    {
+      "word": "spot",
+      "start": 39.487,
+      "end": 39.75
+    },
+    {
+      "word": "the",
+      "start": 39.763,
+      "end": 39.838
+    },
+    {
+      "word": "exact",
+      "start": 39.85,
+      "end": 40.375
+    },
+    {
+      "word": "loop",
+      "start": 40.388,
+      "end": 40.6
+    },
+    {
+      "word": "stealing",
+      "start": 40.612,
+      "end": 41.0
+    },
+    {
+      "word": "nearly",
+      "start": 41.013,
+      "end": 41.325
+    },
+    {
+      "word": "half",
+      "start": 41.337,
+      "end": 41.637
+    },
+    {
+      "word": "your",
+      "start": 41.65,
+      "end": 41.775
+    },
+    {
+      "word": "waking",
+      "start": 41.788,
+      "end": 42.113
+    },
+    {
+      "word": "hours",
+      "start": 42.125,
+      "end": 42.562
+    },
+    {
+      "word": "and",
+      "start": 42.775,
+      "end": 42.887
+    },
+    {
+      "word": "the",
+      "start": 42.9,
+      "end": 42.962
+    },
+    {
+      "word": "simple",
+      "start": 42.975,
+      "end": 43.363
+    },
+    {
+      "word": "physical",
+      "start": 43.375,
+      "end": 43.75
+    },
+    {
+      "word": "reset",
+      "start": 43.763,
+      "end": 44.163
+    },
+    {
+      "word": "that",
+      "start": 44.175,
+      "end": 44.3
+    },
+    {
+      "word": "shuts",
+      "start": 44.312,
+      "end": 44.638
+    },
+    {
+      "word": "all",
+      "start": 44.65,
+      "end": 44.8
+    },
+    {
+      "word": "seven",
+      "start": 44.812,
+      "end": 45.087
+    },
+    {
+      "word": "down",
+      "start": 45.1,
+      "end": 45.337
+    },
+    {
+      "word": "for",
+      "start": 45.35,
+      "end": 45.475
+    },
+    {
+      "word": "good",
+      "start": 45.487,
+      "end": 45.825
+    },
+    {
+      "word": "Trap",
+      "start": 46.3,
+      "end": 46.663
+    },
+    {
+      "word": "number",
+      "start": 46.675,
+      "end": 46.975
+    },
+    {
+      "word": "one",
+      "start": 46.988,
+      "end": 47.138
+    },
+    {
+      "word": "strikes",
+      "start": 47.15,
+      "end": 47.513
+    },
+    {
+      "word": "before",
+      "start": 47.525,
+      "end": 47.863
+    },
+    {
+      "word": "your",
+      "start": 47.875,
+      "end": 47.988
+    },
+    {
+      "word": "feet",
+      "start": 48.0,
+      "end": 48.325
+    },
+    {
+      "word": "even",
+      "start": 48.375,
+      "end": 48.6
+    },
+    {
+      "word": "touch",
+      "start": 48.613,
+      "end": 48.863
+    },
+    {
+      "word": "the",
+      "start": 48.875,
+      "end": 48.975
+    },
+    {
+      "word": "bedroom",
+      "start": 48.988,
+      "end": 49.3
+    },
+    {
+      "word": "floor",
+      "start": 49.312,
+      "end": 49.713
+    },
+    {
+      "word": "the",
+      "start": 50.062,
+      "end": 50.15
+    },
+    {
+      "word": "five-minute",
+      "start": 50.163,
+      "end": 50.7
+    },
+    {
+      "word": "snooze",
+      "start": 50.713,
+      "end": 51.025
+    },
+    {
+      "word": "illusion",
+      "start": 51.038,
+      "end": 51.425
+    },
+    {
+      "word": "Ever",
+      "start": 51.788,
+      "end": 52.075
+    },
+    {
+      "word": "wonder",
+      "start": 52.088,
+      "end": 52.312
+    },
+    {
+      "word": "why",
+      "start": 52.325,
+      "end": 52.488
+    },
+    {
+      "word": "tapping",
+      "start": 52.5,
+      "end": 52.963
+    },
+    {
+      "word": "snooze",
+      "start": 52.975,
+      "end": 53.338
+    },
+    {
+      "word": "for",
+      "start": 53.35,
+      "end": 53.5
+    },
+    {
+      "word": "five",
+      "start": 53.513,
+      "end": 53.888
+    },
+    {
+      "word": "innocent",
+      "start": 53.913,
+      "end": 54.238
+    },
+    {
+      "word": "minutes",
+      "start": 54.25,
+      "end": 54.525
+    },
+    {
+      "word": "somehow",
+      "start": 54.538,
+      "end": 54.812
+    },
+    {
+      "word": "teleports",
+      "start": 54.825,
+      "end": 55.45
+    },
+    {
+      "word": "you",
+      "start": 55.463,
+      "end": 55.55
+    },
+    {
+      "word": "fifty",
+      "start": 55.562,
+      "end": 55.85
+    },
+    {
+      "word": "minutes",
+      "start": 55.863,
+      "end": 56.138
+    },
+    {
+      "word": "into",
+      "start": 56.15,
+      "end": 56.312
+    },
+    {
+      "word": "the",
+      "start": 56.325,
+      "end": 56.388
+    },
+    {
+      "word": "future",
+      "start": 56.4,
+      "end": 56.838
+    },
+    {
+      "word": "When",
+      "start": 57.2,
+      "end": 57.388
+    },
+    {
+      "word": "your",
+      "start": 57.4,
+      "end": 57.5
+    },
+    {
+      "word": "first",
+      "start": 57.513,
+      "end": 57.85
+    },
+    {
+      "word": "alarm",
+      "start": 57.863,
+      "end": 58.188
+    },
+    {
+      "word": "rings",
+      "start": 58.2,
+      "end": 58.538
+    },
+    {
+      "word": "your",
+      "start": 58.713,
+      "end": 58.812
+    },
+    {
+      "word": "brain",
+      "start": 58.825,
+      "end": 59.15
+    },
+    {
+      "word": "has",
+      "start": 59.163,
+      "end": 59.35
+    },
+    {
+      "word": "usually",
+      "start": 59.363,
+      "end": 59.775
+    },
+    {
+      "word": "not",
+      "start": 59.788,
+      "end": 60.075
+    },
+    {
+      "word": "finished",
+      "start": 60.088,
+      "end": 60.388
+    },
+    {
+      "word": "its",
+      "start": 60.4,
+      "end": 60.5
+    },
+    {
+      "word": "current",
+      "start": 60.513,
+      "end": 60.863
+    },
+    {
+      "word": "slow-wave",
+      "start": 60.875,
+      "end": 61.538
+    },
+    {
+      "word": "or",
+      "start": 61.713,
+      "end": 61.812
+    },
+    {
+      "word": "light",
+      "start": 61.825,
+      "end": 62.088
+    },
+    {
+      "word": "REM",
+      "start": 62.1,
+      "end": 62.3
+    },
+    {
+      "word": "phase",
+      "start": 62.312,
+      "end": 62.65
+    },
+    {
+      "word": "cleanly",
+      "start": 62.663,
+      "end": 63.138
+    },
+    {
+      "word": "The",
+      "start": 63.5,
+      "end": 63.688
+    },
+    {
+      "word": "instant",
+      "start": 63.7,
+      "end": 64.037
+    },
+    {
+      "word": "you",
+      "start": 64.05,
+      "end": 64.125
+    },
+    {
+      "word": "slam",
+      "start": 64.138,
+      "end": 64.5
+    },
+    {
+      "word": "snooze",
+      "start": 64.513,
+      "end": 64.912
+    },
+    {
+      "word": "and",
+      "start": 64.925,
+      "end": 65.025
+    },
+    {
+      "word": "burrow",
+      "start": 65.037,
+      "end": 65.388
+    },
+    {
+      "word": "back",
+      "start": 65.4,
+      "end": 65.688
+    },
+    {
+      "word": "under",
+      "start": 65.7,
+      "end": 65.875
+    },
+    {
+      "word": "the",
+      "start": 65.888,
+      "end": 65.975
+    },
+    {
+      "word": "warm",
+      "start": 65.988,
+      "end": 66.288
+    },
+    {
+      "word": "blanket",
+      "start": 66.3,
+      "end": 66.725
+    },
+    {
+      "word": "your",
+      "start": 67.037,
+      "end": 67.138
+    },
+    {
+      "word": "nervous",
+      "start": 67.15,
+      "end": 67.513
+    },
+    {
+      "word": "system",
+      "start": 67.525,
+      "end": 67.85
+    },
+    {
+      "word": "assumes",
+      "start": 67.875,
+      "end": 68.263
+    },
+    {
+      "word": "the",
+      "start": 68.275,
+      "end": 68.35
+    },
+    {
+      "word": "morning",
+      "start": 68.363,
+      "end": 68.7
+    },
+    {
+      "word": "emergency",
+      "start": 68.713,
+      "end": 69.338
+    },
+    {
+      "word": "is",
+      "start": 69.35,
+      "end": 69.537
+    },
+    {
+      "word": "over",
+      "start": 69.562,
+      "end": 69.963
+    },
+    {
+      "word": "and",
+      "start": 70.0,
+      "end": 70.113
+    },
+    {
+      "word": "plunges",
+      "start": 70.125,
+      "end": 70.538
+    },
+    {
+      "word": "straight",
+      "start": 70.55,
+      "end": 70.9
+    },
+    {
+      "word": "back",
+      "start": 70.912,
+      "end": 71.175
+    },
+    {
+      "word": "into",
+      "start": 71.188,
+      "end": 71.425
+    },
+    {
+      "word": "a",
+      "start": 71.438,
+      "end": 71.513
+    },
+    {
+      "word": "brand-new",
+      "start": 71.525,
+      "end": 71.987
+    },
+    {
+      "word": "sleep",
+      "start": 72.0,
+      "end": 72.325
+    },
+    {
+      "word": "cycle",
+      "start": 72.338,
+      "end": 72.75
+    },
+    {
+      "word": "Even",
+      "start": 73.113,
+      "end": 73.4
+    },
+    {
+      "word": "worse",
+      "start": 73.412,
+      "end": 73.875
+    },
+    {
+      "word": "interrupting",
+      "start": 74.062,
+      "end": 74.588
+    },
+    {
+      "word": "that",
+      "start": 74.6,
+      "end": 74.75
+    },
+    {
+      "word": "brand-new",
+      "start": 74.763,
+      "end": 75.225
+    },
+    {
+      "word": "cycle",
+      "start": 75.238,
+      "end": 75.638
+    },
+    {
+      "word": "ten",
+      "start": 75.65,
+      "end": 75.875
+    },
+    {
+      "word": "minutes",
+      "start": 75.888,
+      "end": 76.162
+    },
+    {
+      "word": "later",
+      "start": 76.175,
+      "end": 76.438
+    },
+    {
+      "word": "triggers",
+      "start": 76.45,
+      "end": 76.888
+    },
+    {
+      "word": "severe",
+      "start": 76.9,
+      "end": 77.275
+    },
+    {
+      "word": "sleep",
+      "start": 77.287,
+      "end": 77.6
+    },
+    {
+      "word": "inertia",
+      "start": 77.613,
+      "end": 78.1
+    },
+    {
+      "word": "a",
+      "start": 78.463,
+      "end": 78.5
+    },
+    {
+      "word": "groggy",
+      "start": 78.513,
+      "end": 78.925
+    },
+    {
+      "word": "chemical",
+      "start": 78.938,
+      "end": 79.3
+    },
+    {
+      "word": "hangover",
+      "start": 79.312,
+      "end": 79.763
+    },
+    {
+      "word": "caused",
+      "start": 79.775,
+      "end": 80.163
+    },
+    {
+      "word": "by",
+      "start": 80.175,
+      "end": 80.3
+    },
+    {
+      "word": "lingering",
+      "start": 80.312,
+      "end": 80.8
+    },
+    {
+      "word": "adenosine",
+      "start": 80.812,
+      "end": 81.412
+    },
+    {
+      "word": "molecules",
+      "start": 81.425,
+      "end": 82.075
+    },
+    {
+      "word": "and",
+      "start": 82.088,
+      "end": 82.188
+    },
+    {
+      "word": "sluggish",
+      "start": 82.2,
+      "end": 82.638
+    },
+    {
+      "word": "blood",
+      "start": 82.65,
+      "end": 82.9
+    },
+    {
+      "word": "flow",
+      "start": 82.912,
+      "end": 83.238
+    },
+    {
+      "word": "in",
+      "start": 83.25,
+      "end": 83.35
+    },
+    {
+      "word": "your",
+      "start": 83.363,
+      "end": 83.463
+    },
+    {
+      "word": "prefrontal",
+      "start": 83.475,
+      "end": 84.0
+    },
+    {
+      "word": "cortex",
+      "start": 84.013,
+      "end": 84.613
+    },
+    {
+      "word": "Your",
+      "start": 84.975,
+      "end": 85.175
+    },
+    {
+      "word": "mattress",
+      "start": 85.188,
+      "end": 85.625
+    },
+    {
+      "word": "literally",
+      "start": 85.638,
+      "end": 86.1
+    },
+    {
+      "word": "feels",
+      "start": 86.113,
+      "end": 86.488
+    },
+    {
+      "word": "three",
+      "start": 86.5,
+      "end": 86.725
+    },
+    {
+      "word": "times",
+      "start": 86.738,
+      "end": 87.088
+    },
+    {
+      "word": "heavier",
+      "start": 87.1,
+      "end": 87.613
+    },
+    {
+      "word": "critical",
+      "start": 87.787,
+      "end": 88.175
+    },
+    {
+      "word": "thinking",
+      "start": 88.188,
+      "end": 88.513
+    },
+    {
+      "word": "drops",
+      "start": 88.525,
+      "end": 88.85
+    },
+    {
+      "word": "to",
+      "start": 88.863,
+      "end": 88.938
+    },
+    {
+      "word": "zombie",
+      "start": 88.95,
+      "end": 89.338
+    },
+    {
+      "word": "speed",
+      "start": 89.35,
+      "end": 89.787
+    },
+    {
+      "word": "and",
+      "start": 90.138,
+      "end": 90.238
+    },
+    {
+      "word": "that",
+      "start": 90.25,
+      "end": 90.425
+    },
+    {
+      "word": "tiny",
+      "start": 90.438,
+      "end": 90.787
+    },
+    {
+      "word": "five-minute",
+      "start": 90.8,
+      "end": 91.375
+    },
+    {
+      "word": "delay",
+      "start": 91.388,
+      "end": 91.675
+    },
+    {
+      "word": "snowballs",
+      "start": 91.688,
+      "end": 92.3
+    },
+    {
+      "word": "into",
+      "start": 92.312,
+      "end": 92.525
+    },
+    {
+      "word": "a",
+      "start": 92.537,
+      "end": 92.613
+    },
+    {
+      "word": "panicked",
+      "start": 92.625,
+      "end": 93.05
+    },
+    {
+      "word": "sprint",
+      "start": 93.062,
+      "end": 93.4
+    },
+    {
+      "word": "down",
+      "start": 93.412,
+      "end": 93.613
+    },
+    {
+      "word": "the",
+      "start": 93.625,
+      "end": 93.7
+    },
+    {
+      "word": "sidewalk",
+      "start": 93.713,
+      "end": 94.288
+    },
+    {
+      "word": "wearing",
+      "start": 94.3,
+      "end": 94.537
+    },
+    {
+      "word": "one",
+      "start": 94.55,
+      "end": 94.688
+    },
+    {
+      "word": "shoe",
+      "start": 94.7,
+      "end": 95.062
+    },
+    {
+      "word": "Instead",
+      "start": 95.425,
+      "end": 95.863
+    },
+    {
+      "word": "of",
+      "start": 95.875,
+      "end": 95.938
+    },
+    {
+      "word": "buying",
+      "start": 95.95,
+      "end": 96.238
+    },
+    {
+      "word": "extra",
+      "start": 96.25,
+      "end": 96.562
+    },
+    {
+      "word": "rest",
+      "start": 96.575,
+      "end": 96.975
+    },
+    {
+      "word": "the",
+      "start": 97.113,
+      "end": 97.213
+    },
+    {
+      "word": "snooze",
+      "start": 97.225,
+      "end": 97.6
+    },
+    {
+      "word": "button",
+      "start": 97.613,
+      "end": 97.863
+    },
+    {
+      "word": "steals",
+      "start": 97.875,
+      "end": 98.225
+    },
+    {
+      "word": "alertness",
+      "start": 98.238,
+      "end": 98.713
+    },
+    {
+      "word": "for",
+      "start": 98.725,
+      "end": 98.838
+    },
+    {
+      "word": "the",
+      "start": 98.85,
+      "end": 98.912
+    },
+    {
+      "word": "next",
+      "start": 98.925,
+      "end": 99.2
+    },
+    {
+      "word": "two",
+      "start": 99.213,
+      "end": 99.363
+    },
+    {
+      "word": "to",
+      "start": 99.375,
+      "end": 99.45
+    },
+    {
+      "word": "four",
+      "start": 99.463,
+      "end": 99.763
+    },
+    {
+      "word": "hours",
+      "start": 99.775,
+      "end": 100.225
+    },
+    {
+      "word": "Fix",
+      "start": 100.588,
+      "end": 100.888
+    },
+    {
+      "word": "it",
+      "start": 100.9,
+      "end": 101.013
+    },
+    {
+      "word": "effortlessly",
+      "start": 101.025,
+      "end": 101.638
+    },
+    {
+      "word": "by",
+      "start": 101.65,
+      "end": 101.812
+    },
+    {
+      "word": "placing",
+      "start": 101.825,
+      "end": 102.225
+    },
+    {
+      "word": "your",
+      "start": 102.238,
+      "end": 102.35
+    },
+    {
+      "word": "loud",
+      "start": 102.363,
+      "end": 102.662
+    },
+    {
+      "word": "alarm",
+      "start": 102.675,
+      "end": 103.0
+    },
+    {
+      "word": "across",
+      "start": 103.013,
+      "end": 103.375
+    },
+    {
+      "word": "the",
+      "start": 103.388,
+      "end": 103.475
+    },
+    {
+      "word": "room",
+      "start": 103.488,
+      "end": 103.787
+    },
+    {
+      "word": "so",
+      "start": 104.05,
+      "end": 104.2
+    },
+    {
+      "word": "standing",
+      "start": 104.213,
+      "end": 104.688
+    },
+    {
+      "word": "upright",
+      "start": 104.7,
+      "end": 105.062
+    },
+    {
+      "word": "physically",
+      "start": 105.075,
+      "end": 105.537
+    },
+    {
+      "word": "breaks",
+      "start": 105.55,
+      "end": 105.888
+    },
+    {
+      "word": "the",
+      "start": 105.9,
+      "end": 105.975
+    },
+    {
+      "word": "inertia",
+      "start": 105.988,
+      "end": 106.412
+    },
+    {
+      "word": "loop",
+      "start": 106.425,
+      "end": 106.662
+    },
+    {
+      "word": "before",
+      "start": 106.675,
+      "end": 107.0
+    },
+    {
+      "word": "your",
+      "start": 107.013,
+      "end": 107.15
+    },
+    {
+      "word": "hand",
+      "start": 107.162,
+      "end": 107.475
+    },
+    {
+      "word": "can",
+      "start": 107.488,
+      "end": 107.625
+    },
+    {
+      "word": "tap",
+      "start": 107.638,
+      "end": 107.888
+    },
+    {
+      "word": "snooze",
+      "start": 107.9,
+      "end": 108.188
+    },
+    {
+      "word": "again",
+      "start": 108.2,
+      "end": 108.537
+    },
+    {
+      "word": "Trap",
+      "start": 109.012,
+      "end": 109.362
+    },
+    {
+      "word": "number",
+      "start": 109.375,
+      "end": 109.65
+    },
+    {
+      "word": "two",
+      "start": 109.662,
+      "end": 109.887
+    },
+    {
+      "word": "hits",
+      "start": 109.9,
+      "end": 110.112
+    },
+    {
+      "word": "seconds",
+      "start": 110.125,
+      "end": 110.562
+    },
+    {
+      "word": "after",
+      "start": 110.575,
+      "end": 110.825
+    },
+    {
+      "word": "your",
+      "start": 110.837,
+      "end": 111.0
+    },
+    {
+      "word": "eyes",
+      "start": 111.012,
+      "end": 111.225
+    },
+    {
+      "word": "finally",
+      "start": 111.237,
+      "end": 111.75
+    },
+    {
+      "word": "open",
+      "start": 111.762,
+      "end": 112.062
+    },
+    {
+      "word": "reaching",
+      "start": 112.475,
+      "end": 112.775
+    },
+    {
+      "word": "straight",
+      "start": 112.787,
+      "end": 113.112
+    },
+    {
+      "word": "for",
+      "start": 113.125,
+      "end": 113.237
+    },
+    {
+      "word": "your",
+      "start": 113.25,
+      "end": 113.362
+    },
+    {
+      "word": "glowing",
+      "start": 113.375,
+      "end": 113.75
+    },
+    {
+      "word": "phone",
+      "start": 113.762,
+      "end": 114.112
+    },
+    {
+      "word": "before",
+      "start": 114.137,
+      "end": 114.475
+    },
+    {
+      "word": "seeing",
+      "start": 114.487,
+      "end": 114.85
+    },
+    {
+      "word": "real",
+      "start": 114.862,
+      "end": 115.075
+    },
+    {
+      "word": "morning",
+      "start": 115.087,
+      "end": 115.4
+    },
+    {
+      "word": "daylight",
+      "start": 115.412,
+      "end": 115.875
+    },
+    {
+      "word": "While",
+      "start": 116.237,
+      "end": 116.487
+    },
+    {
+      "word": "you",
+      "start": 116.5,
+      "end": 116.6
+    },
+    {
+      "word": "scroll",
+      "start": 116.612,
+      "end": 116.9
+    },
+    {
+      "word": "messages",
+      "start": 116.912,
+      "end": 117.487
+    },
+    {
+      "word": "news",
+      "start": 117.6,
+      "end": 117.862
+    },
+    {
+      "word": "alerts",
+      "start": 117.875,
+      "end": 118.35
+    },
+    {
+      "word": "and",
+      "start": 118.6,
+      "end": 118.7
+    },
+    {
+      "word": "short",
+      "start": 118.712,
+      "end": 119.037
+    },
+    {
+      "word": "vertical",
+      "start": 119.05,
+      "end": 119.462
+    },
+    {
+      "word": "clips",
+      "start": 119.475,
+      "end": 119.8
+    },
+    {
+      "word": "still",
+      "start": 119.812,
+      "end": 120.062
+    },
+    {
+      "word": "horizontal",
+      "start": 120.075,
+      "end": 120.725
+    },
+    {
+      "word": "under",
+      "start": 120.737,
+      "end": 120.925
+    },
+    {
+      "word": "your",
+      "start": 120.937,
+      "end": 121.075
+    },
+    {
+      "word": "pillow",
+      "start": 121.087,
+      "end": 121.525
+    },
+    {
+      "word": "your",
+      "start": 121.85,
+      "end": 122.012
+    },
+    {
+      "word": "retinas",
+      "start": 122.025,
+      "end": 122.4
+    },
+    {
+      "word": "absorb",
+      "start": 122.412,
+      "end": 122.8
+    },
+    {
+      "word": "intense",
+      "start": 122.812,
+      "end": 123.237
+    },
+    {
+      "word": "blue",
+      "start": 123.25,
+      "end": 123.55
+    },
+    {
+      "word": "wavelengths",
+      "start": 123.562,
+      "end": 124.187
+    },
+    {
+      "word": "paired",
+      "start": 124.2,
+      "end": 124.525
+    },
+    {
+      "word": "with",
+      "start": 124.537,
+      "end": 124.675
+    },
+    {
+      "word": "rapid",
+      "start": 124.687,
+      "end": 125.112
+    },
+    {
+      "word": "unpredictable",
+      "start": 125.537,
+      "end": 126.162
+    },
+    {
+      "word": "reward",
+      "start": 126.175,
+      "end": 126.587
+    },
+    {
+      "word": "spikes",
+      "start": 126.6,
+      "end": 127.162
+    },
+    {
+      "word": "Within",
+      "start": 127.525,
+      "end": 127.925
+    },
+    {
+      "word": "ninety",
+      "start": 127.937,
+      "end": 128.187
+    },
+    {
+      "word": "short",
+      "start": 128.2,
+      "end": 128.5
+    },
+    {
+      "word": "seconds",
+      "start": 128.512,
+      "end": 129.05
+    },
+    {
+      "word": "dopamine",
+      "start": 129.225,
+      "end": 129.662
+    },
+    {
+      "word": "surges",
+      "start": 129.674,
+      "end": 130.1
+    },
+    {
+      "word": "far",
+      "start": 130.112,
+      "end": 130.35
+    },
+    {
+      "word": "above",
+      "start": 130.362,
+      "end": 130.65
+    },
+    {
+      "word": "baseline",
+      "start": 130.662,
+      "end": 131.225
+    },
+    {
+      "word": "while",
+      "start": 131.237,
+      "end": 131.387
+    },
+    {
+      "word": "stress",
+      "start": 131.4,
+      "end": 131.737
+    },
+    {
+      "word": "cortisol",
+      "start": 131.75,
+      "end": 132.299
+    },
+    {
+      "word": "rises",
+      "start": 132.312,
+      "end": 132.712
+    },
+    {
+      "word": "to",
+      "start": 132.725,
+      "end": 132.812
+    },
+    {
+      "word": "prepare",
+      "start": 132.825,
+      "end": 133.275
+    },
+    {
+      "word": "your",
+      "start": 133.287,
+      "end": 133.424
+    },
+    {
+      "word": "body",
+      "start": 133.437,
+      "end": 133.799
+    },
+    {
+      "word": "for",
+      "start": 133.812,
+      "end": 133.975
+    },
+    {
+      "word": "imaginary",
+      "start": 133.987,
+      "end": 134.612
+    },
+    {
+      "word": "social",
+      "start": 134.625,
+      "end": 135.049
+    },
+    {
+      "word": "emergencies",
+      "start": 135.062,
+      "end": 135.725
+    },
+    {
+      "word": "framed",
+      "start": 135.737,
+      "end": 136.15
+    },
+    {
+      "word": "inside",
+      "start": 136.162,
+      "end": 136.537
+    },
+    {
+      "word": "a",
+      "start": 136.549,
+      "end": 136.6
+    },
+    {
+      "word": "tiny",
+      "start": 136.612,
+      "end": 136.975
+    },
+    {
+      "word": "glass",
+      "start": 136.987,
+      "end": 137.337
+    },
+    {
+      "word": "rectangle",
+      "start": 137.35,
+      "end": 137.962
+    },
+    {
+      "word": "Now",
+      "start": 138.325,
+      "end": 138.587
+    },
+    {
+      "word": "compare",
+      "start": 138.6,
+      "end": 138.962
+    },
+    {
+      "word": "that",
+      "start": 138.975,
+      "end": 139.237
+    },
+    {
+      "word": "overstimulated",
+      "start": 139.337,
+      "end": 140.212
+    },
+    {
+      "word": "fireworks",
+      "start": 140.225,
+      "end": 140.875
+    },
+    {
+      "word": "show",
+      "start": 140.887,
+      "end": 141.087
+    },
+    {
+      "word": "against",
+      "start": 141.1,
+      "end": 141.45
+    },
+    {
+      "word": "everything",
+      "start": 141.6,
+      "end": 142.012
+    },
+    {
+      "word": "normal",
+      "start": 142.024,
+      "end": 142.399
+    },
+    {
+      "word": "waiting",
+      "start": 142.412,
+      "end": 142.687
+    },
+    {
+      "word": "in",
+      "start": 142.7,
+      "end": 142.775
+    },
+    {
+      "word": "your",
+      "start": 142.787,
+      "end": 142.925
+    },
+    {
+      "word": "actual",
+      "start": 142.937,
+      "end": 143.387
+    },
+    {
+      "word": "schedule",
+      "start": 143.399,
+      "end": 143.862
+    },
+    {
+      "word": "reading",
+      "start": 144.237,
+      "end": 144.512
+    },
+    {
+      "word": "a",
+      "start": 144.524,
+      "end": 144.575
+    },
+    {
+      "word": "textbook",
+      "start": 144.587,
+      "end": 145.012
+    },
+    {
+      "word": "chapter",
+      "start": 145.024,
+      "end": 145.512
+    },
+    {
+      "word": "answering",
+      "start": 145.925,
+      "end": 146.275
+    },
+    {
+      "word": "client",
+      "start": 146.287,
+      "end": 146.687
+    },
+    {
+      "word": "emails",
+      "start": 146.7,
+      "end": 147.15
+    },
+    {
+      "word": "writing",
+      "start": 147.45,
+      "end": 147.725
+    },
+    {
+      "word": "clean",
+      "start": 147.737,
+      "end": 148.037
+    },
+    {
+      "word": "code",
+      "start": 148.05,
+      "end": 148.375
+    },
+    {
+      "word": "or",
+      "start": 148.725,
+      "end": 148.812
+    },
+    {
+      "word": "cooking",
+      "start": 148.837,
+      "end": 149.174
+    },
+    {
+      "word": "simple",
+      "start": 149.187,
+      "end": 149.487
+    },
+    {
+      "word": "breakfast",
+      "start": 149.5,
+      "end": 149.912
+    },
+    {
+      "word": "eggs",
+      "start": 149.925,
+      "end": 150.275
+    },
+    {
+      "word": "Compared",
+      "start": 150.637,
+      "end": 151.05
+    },
+    {
+      "word": "to",
+      "start": 151.062,
+      "end": 151.125
+    },
+    {
+      "word": "forty",
+      "start": 151.137,
+      "end": 151.462
+    },
+    {
+      "word": "novel",
+      "start": 151.475,
+      "end": 151.787
+    },
+    {
+      "word": "headlines",
+      "start": 151.8,
+      "end": 152.262
+    },
+    {
+      "word": "per",
+      "start": 152.274,
+      "end": 152.424
+    },
+    {
+      "word": "minute",
+      "start": 152.437,
+      "end": 152.787
+    },
+    {
+      "word": "meaningful",
+      "start": 153.162,
+      "end": 153.662
+    },
+    {
+      "word": "real-world",
+      "start": 153.675,
+      "end": 154.2
+    },
+    {
+      "word": "work",
+      "start": 154.212,
+      "end": 154.475
+    },
+    {
+      "word": "looks",
+      "start": 154.487,
+      "end": 154.712
+    },
+    {
+      "word": "gray",
+      "start": 154.725,
+      "end": 155.087
+    },
+    {
+      "word": "slow",
+      "start": 155.45,
+      "end": 155.912
+    },
+    {
+      "word": "and",
+      "start": 156.212,
+      "end": 156.362
+    },
+    {
+      "word": "painfully",
+      "start": 156.375,
+      "end": 156.837
+    },
+    {
+      "word": "boring",
+      "start": 156.85,
+      "end": 157.225
+    },
+    {
+      "word": "to",
+      "start": 157.237,
+      "end": 157.337
+    },
+    {
+      "word": "your",
+      "start": 157.35,
+      "end": 157.45
+    },
+    {
+      "word": "temporarily",
+      "start": 157.462,
+      "end": 158.125
+    },
+    {
+      "word": "drained",
+      "start": 158.137,
+      "end": 158.587
+    },
+    {
+      "word": "dopamine",
+      "start": 158.6,
+      "end": 159.024
+    },
+    {
+      "word": "receptors",
+      "start": 159.037,
+      "end": 159.687
+    },
+    {
+      "word": "That",
+      "start": 160.05,
+      "end": 160.25
+    },
+    {
+      "word": "is",
+      "start": 160.262,
+      "end": 160.35
+    },
+    {
+      "word": "why",
+      "start": 160.362,
+      "end": 160.487
+    },
+    {
+      "word": "mornings",
+      "start": 160.5,
+      "end": 160.937
+    },
+    {
+      "word": "starting",
+      "start": 160.95,
+      "end": 161.35
+    },
+    {
+      "word": "with",
+      "start": 161.362,
+      "end": 161.512
+    },
+    {
+      "word": "bed",
+      "start": 161.524,
+      "end": 161.725
+    },
+    {
+      "word": "scrolling",
+      "start": 161.737,
+      "end": 162.187
+    },
+    {
+      "word": "feel",
+      "start": 162.2,
+      "end": 162.437
+    },
+    {
+      "word": "strangely",
+      "start": 162.45,
+      "end": 162.975
+    },
+    {
+      "word": "heavy",
+      "start": 162.987,
+      "end": 163.462
+    },
+    {
+      "word": "and",
+      "start": 163.475,
+      "end": 163.562
+    },
+    {
+      "word": "unmotivated",
+      "start": 163.575,
+      "end": 164.312
+    },
+    {
+      "word": "even",
+      "start": 164.387,
+      "end": 164.637
+    },
+    {
+      "word": "after",
+      "start": 164.649,
+      "end": 165.0
+    },
+    {
+      "word": "eight",
+      "start": 165.012,
+      "end": 165.175
+    },
+    {
+      "word": "hours",
+      "start": 165.187,
+      "end": 165.475
+    },
+    {
+      "word": "of",
+      "start": 165.487,
+      "end": 165.562
+    },
+    {
+      "word": "sleep",
+      "start": 165.575,
+      "end": 166.025
+    },
+    {
+      "word": "Your",
+      "start": 166.387,
+      "end": 166.6
+    },
+    {
+      "word": "brain",
+      "start": 166.612,
+      "end": 166.9
+    },
+    {
+      "word": "already",
+      "start": 166.912,
+      "end": 167.262
+    },
+    {
+      "word": "spent",
+      "start": 167.274,
+      "end": 167.562
+    },
+    {
+      "word": "its",
+      "start": 167.575,
+      "end": 167.712
+    },
+    {
+      "word": "daily",
+      "start": 167.725,
+      "end": 168.075
+    },
+    {
+      "word": "curiosity",
+      "start": 168.087,
+      "end": 168.837
+    },
+    {
+      "word": "budget",
+      "start": 168.85,
+      "end": 169.162
+    },
+    {
+      "word": "before",
+      "start": 169.175,
+      "end": 169.537
+    },
+    {
+      "word": "brushing",
+      "start": 169.55,
+      "end": 169.937
+    },
+    {
+      "word": "its",
+      "start": 169.95,
+      "end": 170.075
+    },
+    {
+      "word": "teeth",
+      "start": 170.087,
+      "end": 170.487
+    },
+    {
+      "word": "Give",
+      "start": 170.85,
+      "end": 171.05
+    },
+    {
+      "word": "yourself",
+      "start": 171.062,
+      "end": 171.524
+    },
+    {
+      "word": "just",
+      "start": 171.537,
+      "end": 171.8
+    },
+    {
+      "word": "fifteen",
+      "start": 171.812,
+      "end": 172.312
+    },
+    {
+      "word": "phone-free",
+      "start": 172.325,
+      "end": 172.812
+    },
+    {
+      "word": "minutes",
+      "start": 172.825,
+      "end": 173.187
+    },
+    {
+      "word": "beside",
+      "start": 173.2,
+      "end": 173.662
+    },
+    {
+      "word": "bright",
+      "start": 173.675,
+      "end": 173.975
+    },
+    {
+      "word": "window",
+      "start": 173.987,
+      "end": 174.3
+    },
+    {
+      "word": "light",
+      "start": 174.312,
+      "end": 174.537
+    },
+    {
+      "word": "first",
+      "start": 174.55,
+      "end": 175.0
+    },
+    {
+      "word": "and",
+      "start": 175.274,
+      "end": 175.362
+    },
+    {
+      "word": "normal",
+      "start": 175.375,
+      "end": 175.725
+    },
+    {
+      "word": "work",
+      "start": 175.737,
+      "end": 175.975
+    },
+    {
+      "word": "feels",
+      "start": 175.987,
+      "end": 176.274
+    },
+    {
+      "word": "dramatically",
+      "start": 176.287,
+      "end": 176.862
+    },
+    {
+      "word": "lighter",
+      "start": 176.875,
+      "end": 177.225
+    },
+    {
+      "word": "all",
+      "start": 177.274,
+      "end": 177.45
+    },
+    {
+      "word": "morning",
+      "start": 177.462,
+      "end": 177.85
+    },
+    {
+      "word": "Trap",
+      "start": 178.324,
+      "end": 178.686
+    },
+    {
+      "word": "number",
+      "start": 178.699,
+      "end": 178.962
+    },
+    {
+      "word": "three",
+      "start": 178.974,
+      "end": 179.236
+    },
+    {
+      "word": "hides",
+      "start": 179.249,
+      "end": 179.587
+    },
+    {
+      "word": "innocently",
+      "start": 179.636,
+      "end": 180.149
+    },
+    {
+      "word": "inside",
+      "start": 180.161,
+      "end": 180.599
+    },
+    {
+      "word": "your",
+      "start": 180.611,
+      "end": 180.699
+    },
+    {
+      "word": "favorite",
+      "start": 180.712,
+      "end": 181.111
+    },
+    {
+      "word": "morning",
+      "start": 181.124,
+      "end": 181.449
+    },
+    {
+      "word": "mug",
+      "start": 181.462,
+      "end": 181.799
+    },
+    {
+      "word": "pouring",
+      "start": 182.174,
+      "end": 182.499
+    },
+    {
+      "word": "coffee",
+      "start": 182.511,
+      "end": 182.949
+    },
+    {
+      "word": "the",
+      "start": 182.962,
+      "end": 183.049
+    },
+    {
+      "word": "exact",
+      "start": 183.061,
+      "end": 183.536
+    },
+    {
+      "word": "instant",
+      "start": 183.549,
+      "end": 183.837
+    },
+    {
+      "word": "you",
+      "start": 183.849,
+      "end": 183.962
+    },
+    {
+      "word": "roll",
+      "start": 183.974,
+      "end": 184.224
+    },
+    {
+      "word": "out",
+      "start": 184.236,
+      "end": 184.374
+    },
+    {
+      "word": "of",
+      "start": 184.386,
+      "end": 184.486
+    },
+    {
+      "word": "bed",
+      "start": 184.499,
+      "end": 184.811
+    },
+    {
+      "word": "Sounds",
+      "start": 185.174,
+      "end": 185.549
+    },
+    {
+      "word": "smart",
+      "start": 185.561,
+      "end": 185.899
+    },
+    {
+      "word": "even",
+      "start": 186.236,
+      "end": 186.399
+    },
+    {
+      "word": "productive",
+      "start": 186.411,
+      "end": 186.949
+    },
+    {
+      "word": "except",
+      "start": 187.199,
+      "end": 187.549
+    },
+    {
+      "word": "your",
+      "start": 187.561,
+      "end": 187.661
+    },
+    {
+      "word": "body",
+      "start": 187.674,
+      "end": 188.111
+    },
+    {
+      "word": "already",
+      "start": 188.124,
+      "end": 188.499
+    },
+    {
+      "word": "runs",
+      "start": 188.511,
+      "end": 188.749
+    },
+    {
+      "word": "a",
+      "start": 188.761,
+      "end": 188.824
+    },
+    {
+      "word": "powerful",
+      "start": 188.837,
+      "end": 189.386
+    },
+    {
+      "word": "built-in",
+      "start": 189.399,
+      "end": 189.724
+    },
+    {
+      "word": "natural",
+      "start": 189.736,
+      "end": 190.136
+    },
+    {
+      "word": "wake-up",
+      "start": 190.149,
+      "end": 190.536
+    },
+    {
+      "word": "chemical",
+      "start": 190.549,
+      "end": 190.962
+    },
+    {
+      "word": "called",
+      "start": 190.974,
+      "end": 191.224
+    },
+    {
+      "word": "cortisol",
+      "start": 191.236,
+      "end": 191.811
+    },
+    {
+      "word": "that",
+      "start": 191.824,
+      "end": 191.949
+    },
+    {
+      "word": "climbs",
+      "start": 191.962,
+      "end": 192.386
+    },
+    {
+      "word": "steeply",
+      "start": 192.399,
+      "end": 192.837
+    },
+    {
+      "word": "thirty",
+      "start": 192.849,
+      "end": 193.236
+    },
+    {
+      "word": "to",
+      "start": 193.249,
+      "end": 193.337
+    },
+    {
+      "word": "forty-five",
+      "start": 193.349,
+      "end": 194.074
+    },
+    {
+      "word": "minutes",
+      "start": 194.087,
+      "end": 194.411
+    },
+    {
+      "word": "after",
+      "start": 194.424,
+      "end": 194.686
+    },
+    {
+      "word": "you",
+      "start": 194.699,
+      "end": 194.824
+    },
+    {
+      "word": "wake",
+      "start": 194.837,
+      "end": 195.061
+    },
+    {
+      "word": "up",
+      "start": 195.074,
+      "end": 195.286
+    },
+    {
+      "word": "Meanwhile",
+      "start": 195.649,
+      "end": 196.311
+    },
+    {
+      "word": "floating",
+      "start": 196.549,
+      "end": 196.886
+    },
+    {
+      "word": "around",
+      "start": 196.899,
+      "end": 197.174
+    },
+    {
+      "word": "your",
+      "start": 197.186,
+      "end": 197.274
+    },
+    {
+      "word": "brain",
+      "start": 197.286,
+      "end": 197.587
+    },
+    {
+      "word": "synapses",
+      "start": 197.599,
+      "end": 198.212
+    },
+    {
+      "word": "sits",
+      "start": 198.236,
+      "end": 198.449
+    },
+    {
+      "word": "a",
+      "start": 198.462,
+      "end": 198.511
+    },
+    {
+      "word": "quiet",
+      "start": 198.524,
+      "end": 198.911
+    },
+    {
+      "word": "fatigue",
+      "start": 198.924,
+      "end": 199.274
+    },
+    {
+      "word": "molecule",
+      "start": 199.286,
+      "end": 199.749
+    },
+    {
+      "word": "called",
+      "start": 199.761,
+      "end": 200.036
+    },
+    {
+      "word": "adenosine",
+      "start": 200.049,
+      "end": 200.624
+    },
+    {
+      "word": "left",
+      "start": 200.999,
+      "end": 201.212
+    },
+    {
+      "word": "over",
+      "start": 201.261,
+      "end": 201.511
+    },
+    {
+      "word": "from",
+      "start": 201.524,
+      "end": 201.674
+    },
+    {
+      "word": "sleep",
+      "start": 201.686,
+      "end": 201.986
+    },
+    {
+      "word": "transition",
+      "start": 201.999,
+      "end": 202.636
+    },
+    {
+      "word": "Here",
+      "start": 202.999,
+      "end": 203.186
+    },
+    {
+      "word": "is",
+      "start": 203.199,
+      "end": 203.299
+    },
+    {
+      "word": "the",
+      "start": 203.311,
+      "end": 203.411
+    },
+    {
+      "word": "secret",
+      "start": 203.424,
+      "end": 203.824
+    },
+    {
+      "word": "nobody",
+      "start": 203.837,
+      "end": 204.212
+    },
+    {
+      "word": "mentions",
+      "start": 204.224,
+      "end": 204.624
+    },
+    {
+      "word": "about",
+      "start": 204.636,
+      "end": 204.886
+    },
+    {
+      "word": "coffee",
+      "start": 204.899,
+      "end": 205.436
+    },
+    {
+      "word": "caffeine",
+      "start": 205.699,
+      "end": 206.261
+    },
+    {
+      "word": "does",
+      "start": 206.274,
+      "end": 206.436
+    },
+    {
+      "word": "not",
+      "start": 206.449,
+      "end": 206.674
+    },
+    {
+      "word": "erase",
+      "start": 206.699,
+      "end": 207.011
+    },
+    {
+      "word": "adenosine",
+      "start": 207.024,
+      "end": 207.574
+    },
+    {
+      "word": "at",
+      "start": 207.587,
+      "end": 207.661
+    },
+    {
+      "word": "all",
+      "start": 207.674,
+      "end": 207.974
+    },
+    {
+      "word": "It",
+      "start": 208.337,
+      "end": 208.524
+    },
+    {
+      "word": "simply",
+      "start": 208.536,
+      "end": 208.874
+    },
+    {
+      "word": "parks",
+      "start": 208.886,
+      "end": 209.311
+    },
+    {
+      "word": "inside",
+      "start": 209.324,
+      "end": 209.761
+    },
+    {
+      "word": "your",
+      "start": 209.774,
+      "end": 209.874
+    },
+    {
+      "word": "brain's",
+      "start": 209.886,
+      "end": 210.212
+    },
+    {
+      "word": "adenosine",
+      "start": 210.224,
+      "end": 210.786
+    },
+    {
+      "word": "receptors",
+      "start": 210.799,
+      "end": 211.349
+    },
+    {
+      "word": "like",
+      "start": 211.361,
+      "end": 211.499
+    },
+    {
+      "word": "a",
+      "start": 211.511,
+      "end": 211.561
+    },
+    {
+      "word": "stubborn",
+      "start": 211.574,
+      "end": 211.999
+    },
+    {
+      "word": "decoy",
+      "start": 212.011,
+      "end": 212.449
+    },
+    {
+      "word": "car",
+      "start": 212.462,
+      "end": 212.761
+    },
+    {
+      "word": "stealing",
+      "start": 212.774,
+      "end": 213.186
+    },
+    {
+      "word": "an",
+      "start": 213.199,
+      "end": 213.286
+    },
+    {
+      "word": "empty",
+      "start": 213.299,
+      "end": 213.511
+    },
+    {
+      "word": "parking",
+      "start": 213.524,
+      "end": 213.899
+    },
+    {
+      "word": "space",
+      "start": 213.911,
+      "end": 214.449
+    },
+    {
+      "word": "Under",
+      "start": 214.811,
+      "end": 215.099
+    },
+    {
+      "word": "normal",
+      "start": 215.111,
+      "end": 215.449
+    },
+    {
+      "word": "timing",
+      "start": 215.462,
+      "end": 215.886
+    },
+    {
+      "word": "rising",
+      "start": 216.199,
+      "end": 216.549
+    },
+    {
+      "word": "morning",
+      "start": 216.561,
+      "end": 216.849
+    },
+    {
+      "word": "cortisol",
+      "start": 216.861,
+      "end": 217.399
+    },
+    {
+      "word": "sweeps",
+      "start": 217.411,
+      "end": 217.736
+    },
+    {
+      "word": "away",
+      "start": 217.749,
+      "end": 218.087
+    },
+    {
+      "word": "residual",
+      "start": 218.099,
+      "end": 218.649
+    },
+    {
+      "word": "grogginess",
+      "start": 218.661,
+      "end": 219.274
+    },
+    {
+      "word": "naturally",
+      "start": 219.286,
+      "end": 219.924
+    },
+    {
+      "word": "while",
+      "start": 219.962,
+      "end": 220.149
+    },
+    {
+      "word": "unblocked",
+      "start": 220.161,
+      "end": 220.574
+    },
+    {
+      "word": "adenosine",
+      "start": 220.587,
+      "end": 221.174
+    },
+    {
+      "word": "slowly",
+      "start": 221.199,
+      "end": 221.649
+    },
+    {
+      "word": "clears",
+      "start": 221.661,
+      "end": 222.011
+    },
+    {
+      "word": "out",
+      "start": 222.024,
+      "end": 222.212
+    },
+    {
+      "word": "on",
+      "start": 222.224,
+      "end": 222.337
+    },
+    {
+      "word": "its",
+      "start": 222.349,
+      "end": 222.486
+    },
+    {
+      "word": "own",
+      "start": 222.499,
+      "end": 222.749
+    },
+    {
+      "word": "When",
+      "start": 223.111,
+      "end": 223.324
+    },
+    {
+      "word": "you",
+      "start": 223.337,
+      "end": 223.399
+    },
+    {
+      "word": "chug",
+      "start": 223.411,
+      "end": 223.636
+    },
+    {
+      "word": "strong",
+      "start": 223.649,
+      "end": 224.011
+    },
+    {
+      "word": "caffeine",
+      "start": 224.024,
+      "end": 224.611
+    },
+    {
+      "word": "right",
+      "start": 224.624,
+      "end": 224.824
+    },
+    {
+      "word": "at",
+      "start": 224.837,
+      "end": 224.924
+    },
+    {
+      "word": "zero",
+      "start": 224.936,
+      "end": 225.236
+    },
+    {
+      "word": "minutes",
+      "start": 225.249,
+      "end": 225.661
+    },
+    {
+      "word": "you",
+      "start": 225.874,
+      "end": 225.962
+    },
+    {
+      "word": "blunt",
+      "start": 225.974,
+      "end": 226.311
+    },
+    {
+      "word": "that",
+      "start": 226.324,
+      "end": 226.462
+    },
+    {
+      "word": "natural",
+      "start": 226.474,
+      "end": 226.936
+    },
+    {
+      "word": "cortisol",
+      "start": 226.949,
+      "end": 227.462
+    },
+    {
+      "word": "pulse",
+      "start": 227.474,
+      "end": 227.786
+    },
+    {
+      "word": "and",
+      "start": 227.799,
+      "end": 227.911
+    },
+    {
+      "word": "trap",
+      "start": 227.924,
+      "end": 228.324
+    },
+    {
+      "word": "un-cleared",
+      "start": 228.411,
+      "end": 228.861
+    },
+    {
+      "word": "adenosine",
+      "start": 228.874,
+      "end": 229.486
+    },
+    {
+      "word": "backing",
+      "start": 229.499,
+      "end": 229.924
+    },
+    {
+      "word": "up",
+      "start": 229.936,
+      "end": 230.049
+    },
+    {
+      "word": "behind",
+      "start": 230.061,
+      "end": 230.499
+    },
+    {
+      "word": "blocked",
+      "start": 230.511,
+      "end": 230.849
+    },
+    {
+      "word": "receptor",
+      "start": 230.861,
+      "end": 231.311
+    },
+    {
+      "word": "gates",
+      "start": 231.324,
+      "end": 231.736
+    },
+    {
+      "word": "Then",
+      "start": 232.099,
+      "end": 232.311
+    },
+    {
+      "word": "around",
+      "start": 232.324,
+      "end": 232.611
+    },
+    {
+      "word": "two",
+      "start": 232.624,
+      "end": 232.837
+    },
+    {
+      "word": "in",
+      "start": 232.849,
+      "end": 232.924
+    },
+    {
+      "word": "the",
+      "start": 232.936,
+      "end": 233.024
+    },
+    {
+      "word": "afternoon",
+      "start": 233.036,
+      "end": 233.611
+    },
+    {
+      "word": "the",
+      "start": 233.837,
+      "end": 233.936
+    },
+    {
+      "word": "caffeine",
+      "start": 233.949,
+      "end": 234.462
+    },
+    {
+      "word": "molecule",
+      "start": 234.474,
+      "end": 234.936
+    },
+    {
+      "word": "finally",
+      "start": 234.949,
+      "end": 235.424
+    },
+    {
+      "word": "unbinds",
+      "start": 235.436,
+      "end": 236.049
+    },
+    {
+      "word": "all",
+      "start": 236.361,
+      "end": 236.524
+    },
+    {
+      "word": "that",
+      "start": 236.536,
+      "end": 236.661
+    },
+    {
+      "word": "stockpiled",
+      "start": 236.674,
+      "end": 237.274
+    },
+    {
+      "word": "fatigue",
+      "start": 237.286,
+      "end": 237.724
+    },
+    {
+      "word": "floods",
+      "start": 237.749,
+      "end": 238.186
+    },
+    {
+      "word": "every",
+      "start": 238.261,
+      "end": 238.511
+    },
+    {
+      "word": "receptor",
+      "start": 238.524,
+      "end": 238.974
+    },
+    {
+      "word": "simultaneously",
+      "start": 238.986,
+      "end": 240.011
+    },
+    {
+      "word": "and",
+      "start": 240.324,
+      "end": 240.436
+    },
+    {
+      "word": "you",
+      "start": 240.449,
+      "end": 240.561
+    },
+    {
+      "word": "crash",
+      "start": 240.574,
+      "end": 240.949
+    },
+    {
+      "word": "into",
+      "start": 240.962,
+      "end": 241.174
+    },
+    {
+      "word": "an",
+      "start": 241.186,
+      "end": 241.311
+    },
+    {
+      "word": "unbearable",
+      "start": 241.324,
+      "end": 242.011
+    },
+    {
+      "word": "afternoon",
+      "start": 242.024,
+      "end": 242.536
+    },
+    {
+      "word": "brick",
+      "start": 242.549,
+      "end": 242.799
+    },
+    {
+      "word": "wall",
+      "start": 242.811,
+      "end": 243.124
+    },
+    {
+      "word": "Drink",
+      "start": 243.486,
+      "end": 243.774
+    },
+    {
+      "word": "a",
+      "start": 243.786,
+      "end": 243.837
+    },
+    {
+      "word": "tall",
+      "start": 243.849,
+      "end": 244.124
+    },
+    {
+      "word": "glass",
+      "start": 244.136,
+      "end": 244.499
+    },
+    {
+      "word": "of",
+      "start": 244.511,
+      "end": 244.599
+    },
+    {
+      "word": "plain",
+      "start": 244.611,
+      "end": 244.936
+    },
+    {
+      "word": "water",
+      "start": 244.949,
+      "end": 245.249
+    },
+    {
+      "word": "first",
+      "start": 245.261,
+      "end": 245.786
+    },
+    {
+      "word": "wait",
+      "start": 246.061,
+      "end": 246.286
+    },
+    {
+      "word": "sixty",
+      "start": 246.299,
+      "end": 246.699
+    },
+    {
+      "word": "minutes",
+      "start": 246.712,
+      "end": 247.024
+    },
+    {
+      "word": "for",
+      "start": 247.036,
+      "end": 247.161
+    },
+    {
+      "word": "natural",
+      "start": 247.174,
+      "end": 247.574
+    },
+    {
+      "word": "cortisol",
+      "start": 247.587,
+      "end": 248.161
+    },
+    {
+      "word": "to",
+      "start": 248.212,
+      "end": 248.311
+    },
+    {
+      "word": "finish",
+      "start": 248.324,
+      "end": 248.624
+    },
+    {
+      "word": "its",
+      "start": 248.636,
+      "end": 248.749
+    },
+    {
+      "word": "morning",
+      "start": 248.761,
+      "end": 249.074
+    },
+    {
+      "word": "peak",
+      "start": 249.087,
+      "end": 249.399
+    },
+    {
+      "word": "and",
+      "start": 249.811,
+      "end": 249.861
+    },
+    {
+      "word": "that",
+      "start": 249.874,
+      "end": 250.049
+    },
+    {
+      "word": "brutal",
+      "start": 250.061,
+      "end": 250.436
+    },
+    {
+      "word": "two",
+      "start": 250.449,
+      "end": 250.649
+    },
+    {
+      "word": "PM",
+      "start": 250.661,
+      "end": 251.099
+    },
+    {
+      "word": "crash",
+      "start": 251.111,
+      "end": 251.524
+    },
+    {
+      "word": "nearly",
+      "start": 251.536,
+      "end": 251.861
+    },
+    {
+      "word": "vanishes",
+      "start": 251.874,
+      "end": 252.512
+    },
+    {
+      "word": "Trap",
+      "start": 252.988,
+      "end": 253.35
+    },
+    {
+      "word": "number",
+      "start": 253.363,
+      "end": 253.625
+    },
+    {
+      "word": "four",
+      "start": 253.638,
+      "end": 253.875
+    },
+    {
+      "word": "explains",
+      "start": 253.888,
+      "end": 254.325
+    },
+    {
+      "word": "one",
+      "start": 254.338,
+      "end": 254.45
+    },
+    {
+      "word": "of",
+      "start": 254.463,
+      "end": 254.525
+    },
+    {
+      "word": "the",
+      "start": 254.538,
+      "end": 254.613
+    },
+    {
+      "word": "strangest",
+      "start": 254.625,
+      "end": 255.213
+    },
+    {
+      "word": "everyday",
+      "start": 255.325,
+      "end": 255.75
+    },
+    {
+      "word": "glitches",
+      "start": 255.763,
+      "end": 256.225
+    },
+    {
+      "word": "in",
+      "start": 256.238,
+      "end": 256.313
+    },
+    {
+      "word": "human",
+      "start": 256.325,
+      "end": 256.625
+    },
+    {
+      "word": "memory",
+      "start": 256.638,
+      "end": 257.05
+    },
+    {
+      "word": "walking",
+      "start": 257.45,
+      "end": 257.788
+    },
+    {
+      "word": "purposefully",
+      "start": 257.8,
+      "end": 258.413
+    },
+    {
+      "word": "into",
+      "start": 258.425,
+      "end": 258.6
+    },
+    {
+      "word": "the",
+      "start": 258.613,
+      "end": 258.713
+    },
+    {
+      "word": "kitchen",
+      "start": 258.725,
+      "end": 259.213
+    },
+    {
+      "word": "or",
+      "start": 259.225,
+      "end": 259.375
+    },
+    {
+      "word": "bedroom",
+      "start": 259.388,
+      "end": 259.875
+    },
+    {
+      "word": "and",
+      "start": 259.963,
+      "end": 260.088
+    },
+    {
+      "word": "immediately",
+      "start": 260.1,
+      "end": 260.713
+    },
+    {
+      "word": "freezing",
+      "start": 260.725,
+      "end": 261.263
+    },
+    {
+      "word": "because",
+      "start": 261.338,
+      "end": 261.638
+    },
+    {
+      "word": "you",
+      "start": 261.65,
+      "end": 261.763
+    },
+    {
+      "word": "forgot",
+      "start": 261.775,
+      "end": 262.15
+    },
+    {
+      "word": "why",
+      "start": 262.163,
+      "end": 262.313
+    },
+    {
+      "word": "you",
+      "start": 262.325,
+      "end": 262.525
+    },
+    {
+      "word": "even",
+      "start": 262.538,
+      "end": 262.788
+    },
+    {
+      "word": "stood",
+      "start": 262.8,
+      "end": 263.038
+    },
+    {
+      "word": "up",
+      "start": 263.05,
+      "end": 263.275
+    },
+    {
+      "word": "Psychologists",
+      "start": 263.638,
+      "end": 264.475
+    },
+    {
+      "word": "call",
+      "start": 264.488,
+      "end": 264.713
+    },
+    {
+      "word": "this",
+      "start": 264.725,
+      "end": 264.875
+    },
+    {
+      "word": "the",
+      "start": 264.888,
+      "end": 265.0
+    },
+    {
+      "word": "doorway",
+      "start": 265.013,
+      "end": 265.413
+    },
+    {
+      "word": "effect",
+      "start": 265.425,
+      "end": 265.838
+    },
+    {
+      "word": "or",
+      "start": 266.213,
+      "end": 266.275
+    },
+    {
+      "word": "more",
+      "start": 266.288,
+      "end": 266.463
+    },
+    {
+      "word": "formally",
+      "start": 266.475,
+      "end": 267.013
+    },
+    {
+      "word": "an",
+      "start": 267.313,
+      "end": 267.388
+    },
+    {
+      "word": "event",
+      "start": 267.4,
+      "end": 267.688
+    },
+    {
+      "word": "boundary",
+      "start": 267.7,
+      "end": 268.125
+    },
+    {
+      "word": "update",
+      "start": 268.138,
+      "end": 268.563
+    },
+    {
+      "word": "Your",
+      "start": 268.925,
+      "end": 269.163
+    },
+    {
+      "word": "brain",
+      "start": 269.175,
+      "end": 269.475
+    },
+    {
+      "word": "does",
+      "start": 269.488,
+      "end": 269.625
+    },
+    {
+      "word": "not",
+      "start": 269.638,
+      "end": 269.863
+    },
+    {
+      "word": "record",
+      "start": 269.875,
+      "end": 270.3
+    },
+    {
+      "word": "daily",
+      "start": 270.313,
+      "end": 270.638
+    },
+    {
+      "word": "experience",
+      "start": 270.65,
+      "end": 271.363
+    },
+    {
+      "word": "as",
+      "start": 271.375,
+      "end": 271.5
+    },
+    {
+      "word": "one",
+      "start": 271.513,
+      "end": 271.688
+    },
+    {
+      "word": "continuous",
+      "start": 271.7,
+      "end": 272.3
+    },
+    {
+      "word": "uninterrupted",
+      "start": 272.313,
+      "end": 272.95
+    },
+    {
+      "word": "video",
+      "start": 272.963,
+      "end": 273.288
+    },
+    {
+      "word": "file",
+      "start": 273.3,
+      "end": 273.725
+    },
+    {
+      "word": "Instead",
+      "start": 274.088,
+      "end": 274.75
+    },
+    {
+      "word": "it",
+      "start": 274.938,
+      "end": 275.013
+    },
+    {
+      "word": "slices",
+      "start": 275.025,
+      "end": 275.525
+    },
+    {
+      "word": "lived",
+      "start": 275.538,
+      "end": 275.763
+    },
+    {
+      "word": "time",
+      "start": 275.775,
+      "end": 276.05
+    },
+    {
+      "word": "into",
+      "start": 276.063,
+      "end": 276.213
+    },
+    {
+      "word": "tidy",
+      "start": 276.225,
+      "end": 276.65
+    },
+    {
+      "word": "episodic",
+      "start": 276.663,
+      "end": 277.225
+    },
+    {
+      "word": "folders",
+      "start": 277.238,
+      "end": 277.675
+    },
+    {
+      "word": "organized",
+      "start": 277.713,
+      "end": 278.325
+    },
+    {
+      "word": "around",
+      "start": 278.338,
+      "end": 278.6
+    },
+    {
+      "word": "physical",
+      "start": 278.613,
+      "end": 279.013
+    },
+    {
+      "word": "locations",
+      "start": 279.025,
+      "end": 279.675
+    },
+    {
+      "word": "and",
+      "start": 279.688,
+      "end": 279.825
+    },
+    {
+      "word": "sensory",
+      "start": 279.838,
+      "end": 280.238
+    },
+    {
+      "word": "context",
+      "start": 280.25,
+      "end": 280.95
+    },
+    {
+      "word": "The",
+      "start": 281.313,
+      "end": 281.488
+    },
+    {
+      "word": "millisecond",
+      "start": 281.5,
+      "end": 282.1
+    },
+    {
+      "word": "you",
+      "start": 282.113,
+      "end": 282.188
+    },
+    {
+      "word": "step",
+      "start": 282.2,
+      "end": 282.475
+    },
+    {
+      "word": "across",
+      "start": 282.488,
+      "end": 282.825
+    },
+    {
+      "word": "a",
+      "start": 282.838,
+      "end": 282.9
+    },
+    {
+      "word": "doorframe",
+      "start": 282.913,
+      "end": 283.525
+    },
+    {
+      "word": "exit",
+      "start": 283.85,
+      "end": 284.1
+    },
+    {
+      "word": "an",
+      "start": 284.113,
+      "end": 284.213
+    },
+    {
+      "word": "elevator",
+      "start": 284.225,
+      "end": 284.725
+    },
+    {
+      "word": "or",
+      "start": 284.988,
+      "end": 285.088
+    },
+    {
+      "word": "switch",
+      "start": 285.1,
+      "end": 285.413
+    },
+    {
+      "word": "cleanly",
+      "start": 285.425,
+      "end": 285.85
+    },
+    {
+      "word": "between",
+      "start": 285.863,
+      "end": 286.3
+    },
+    {
+      "word": "totally",
+      "start": 286.313,
+      "end": 286.763
+    },
+    {
+      "word": "different",
+      "start": 286.788,
+      "end": 287.113
+    },
+    {
+      "word": "full-screen",
+      "start": 287.125,
+      "end": 287.6
+    },
+    {
+      "word": "apps",
+      "start": 287.613,
+      "end": 287.975
+    },
+    {
+      "word": "your",
+      "start": 288.35,
+      "end": 288.55
+    },
+    {
+      "word": "hippocampus",
+      "start": 288.563,
+      "end": 289.275
+    },
+    {
+      "word": "files",
+      "start": 289.288,
+      "end": 289.675
+    },
+    {
+      "word": "away",
+      "start": 289.688,
+      "end": 289.925
+    },
+    {
+      "word": "the",
+      "start": 289.938,
+      "end": 290.038
+    },
+    {
+      "word": "previous",
+      "start": 290.05,
+      "end": 290.613
+    },
+    {
+      "word": "room's",
+      "start": 290.625,
+      "end": 290.925
+    },
+    {
+      "word": "temporary",
+      "start": 290.938,
+      "end": 291.463
+    },
+    {
+      "word": "folder",
+      "start": 291.475,
+      "end": 291.85
+    },
+    {
+      "word": "to",
+      "start": 291.863,
+      "end": 291.975
+    },
+    {
+      "word": "clear",
+      "start": 291.988,
+      "end": 292.363
+    },
+    {
+      "word": "working",
+      "start": 292.375,
+      "end": 292.713
+    },
+    {
+      "word": "memory",
+      "start": 292.725,
+      "end": 293.088
+    },
+    {
+      "word": "for",
+      "start": 293.1,
+      "end": 293.263
+    },
+    {
+      "word": "incoming",
+      "start": 293.288,
+      "end": 293.738
+    },
+    {
+      "word": "sights",
+      "start": 293.75,
+      "end": 294.175
+    },
+    {
+      "word": "and",
+      "start": 294.188,
+      "end": 294.313
+    },
+    {
+      "word": "sounds",
+      "start": 294.325,
+      "end": 294.713
+    },
+    {
+      "word": "in",
+      "start": 294.725,
+      "end": 294.775
+    },
+    {
+      "word": "the",
+      "start": 294.788,
+      "end": 294.838
+    },
+    {
+      "word": "new",
+      "start": 294.85,
+      "end": 294.988
+    },
+    {
+      "word": "space",
+      "start": 295.0,
+      "end": 295.55
+    },
+    {
+      "word": "That",
+      "start": 295.913,
+      "end": 296.163
+    },
+    {
+      "word": "automatic",
+      "start": 296.175,
+      "end": 296.675
+    },
+    {
+      "word": "housekeeping",
+      "start": 296.688,
+      "end": 297.338
+    },
+    {
+      "word": "swap",
+      "start": 297.35,
+      "end": 297.675
+    },
+    {
+      "word": "happens",
+      "start": 297.688,
+      "end": 298.05
+    },
+    {
+      "word": "subconsciously",
+      "start": 298.063,
+      "end": 298.825
+    },
+    {
+      "word": "in",
+      "start": 298.838,
+      "end": 298.913
+    },
+    {
+      "word": "a",
+      "start": 298.925,
+      "end": 298.975
+    },
+    {
+      "word": "fraction",
+      "start": 298.988,
+      "end": 299.463
+    },
+    {
+      "word": "of",
+      "start": 299.475,
+      "end": 299.55
+    },
+    {
+      "word": "a",
+      "start": 299.563,
+      "end": 299.625
+    },
+    {
+      "word": "second",
+      "start": 299.638,
+      "end": 300.138
+    },
+    {
+      "word": "accidentally",
+      "start": 300.463,
+      "end": 301.088
+    },
+    {
+      "word": "dumping",
+      "start": 301.1,
+      "end": 301.463
+    },
+    {
+      "word": "whatever",
+      "start": 301.475,
+      "end": 301.763
+    },
+    {
+      "word": "fragile",
+      "start": 301.775,
+      "end": 302.288
+    },
+    {
+      "word": "un-anchored",
+      "start": 302.663,
+      "end": 303.063
+    },
+    {
+      "word": "intention",
+      "start": 303.075,
+      "end": 303.563
+    },
+    {
+      "word": "you",
+      "start": 303.575,
+      "end": 303.7
+    },
+    {
+      "word": "carried",
+      "start": 303.713,
+      "end": 304.075
+    },
+    {
+      "word": "across",
+      "start": 304.088,
+      "end": 304.45
+    },
+    {
+      "word": "the",
+      "start": 304.463,
+      "end": 304.563
+    },
+    {
+      "word": "threshold",
+      "start": 304.575,
+      "end": 305.1
+    },
+    {
+      "word": "like",
+      "start": 305.488,
+      "end": 305.613
+    },
+    {
+      "word": "grabbing",
+      "start": 305.625,
+      "end": 305.988
+    },
+    {
+      "word": "your",
+      "start": 306.0,
+      "end": 306.1
+    },
+    {
+      "word": "phone",
+      "start": 306.113,
+      "end": 306.413
+    },
+    {
+      "word": "charger",
+      "start": 306.425,
+      "end": 306.888
+    },
+    {
+      "word": "returning",
+      "start": 307.238,
+      "end": 307.638
+    },
+    {
+      "word": "your",
+      "start": 307.65,
+      "end": 307.775
+    },
+    {
+      "word": "keys",
+      "start": 307.788,
+      "end": 308.25
+    },
+    {
+      "word": "or",
+      "start": 308.513,
+      "end": 308.638
+    },
+    {
+      "word": "refilling",
+      "start": 308.65,
+      "end": 309.088
+    },
+    {
+      "word": "your",
+      "start": 309.1,
+      "end": 309.225
+    },
+    {
+      "word": "water",
+      "start": 309.238,
+      "end": 309.538
+    },
+    {
+      "word": "bottle",
+      "start": 309.55,
+      "end": 309.913
+    },
+    {
+      "word": "It",
+      "start": 310.275,
+      "end": 310.438
+    },
+    {
+      "word": "triggers",
+      "start": 310.45,
+      "end": 310.838
+    },
+    {
+      "word": "twice",
+      "start": 310.85,
+      "end": 311.2
+    },
+    {
+      "word": "as",
+      "start": 311.213,
+      "end": 311.338
+    },
+    {
+      "word": "often",
+      "start": 311.35,
+      "end": 311.713
+    },
+    {
+      "word": "when",
+      "start": 311.725,
+      "end": 311.863
+    },
+    {
+      "word": "your",
+      "start": 311.875,
+      "end": 311.975
+    },
+    {
+      "word": "attention",
+      "start": 311.988,
+      "end": 312.475
+    },
+    {
+      "word": "is",
+      "start": 312.5,
+      "end": 312.65
+    },
+    {
+      "word": "already",
+      "start": 312.663,
+      "end": 313.0
+    },
+    {
+      "word": "split",
+      "start": 313.013,
+      "end": 313.325
+    },
+    {
+      "word": "across",
+      "start": 313.338,
+      "end": 313.7
+    },
+    {
+      "word": "background",
+      "start": 313.713,
+      "end": 314.25
+    },
+    {
+      "word": "audio",
+      "start": 314.263,
+      "end": 314.688
+    },
+    {
+      "word": "unread",
+      "start": 315.013,
+      "end": 315.388
+    },
+    {
+      "word": "chats",
+      "start": 315.4,
+      "end": 315.875
+    },
+    {
+      "word": "or",
+      "start": 316.138,
+      "end": 316.213
+    },
+    {
+      "word": "future",
+      "start": 316.225,
+      "end": 316.6
+    },
+    {
+      "word": "worries",
+      "start": 316.613,
+      "end": 317.038
+    },
+    {
+      "word": "Want",
+      "start": 317.4,
+      "end": 317.625
+    },
+    {
+      "word": "an",
+      "start": 317.638,
+      "end": 317.726
+    },
+    {
+      "word": "instant",
+      "start": 317.738,
+      "end": 318.063
+    },
+    {
+      "word": "fix",
+      "start": 318.075,
+      "end": 318.525
+    },
+    {
+      "word": "Speak",
+      "start": 318.888,
+      "end": 319.238
+    },
+    {
+      "word": "your",
+      "start": 319.25,
+      "end": 319.35
+    },
+    {
+      "word": "simple",
+      "start": 319.363,
+      "end": 319.7
+    },
+    {
+      "word": "three-word",
+      "start": 319.713,
+      "end": 320.226
+    },
+    {
+      "word": "mission",
+      "start": 320.238,
+      "end": 320.525
+    },
+    {
+      "word": "softly",
+      "start": 320.538,
+      "end": 321.013
+    },
+    {
+      "word": "out",
+      "start": 321.025,
+      "end": 321.213
+    },
+    {
+      "word": "loud",
+      "start": 321.226,
+      "end": 321.588
+    },
+    {
+      "word": "before",
+      "start": 321.601,
+      "end": 321.925
+    },
+    {
+      "word": "touching",
+      "start": 321.938,
+      "end": 322.25
+    },
+    {
+      "word": "the",
+      "start": 322.263,
+      "end": 322.351
+    },
+    {
+      "word": "doorknob",
+      "start": 322.363,
+      "end": 322.838
+    },
+    {
+      "word": "or",
+      "start": 323.238,
+      "end": 323.313
+    },
+    {
+      "word": "pinch",
+      "start": 323.325,
+      "end": 323.601
+    },
+    {
+      "word": "your",
+      "start": 323.613,
+      "end": 323.713
+    },
+    {
+      "word": "thumb",
+      "start": 323.726,
+      "end": 324.088
+    },
+    {
+      "word": "and",
+      "start": 324.113,
+      "end": 324.25
+    },
+    {
+      "word": "index",
+      "start": 324.263,
+      "end": 324.663
+    },
+    {
+      "word": "finger",
+      "start": 324.675,
+      "end": 324.938
+    },
+    {
+      "word": "together",
+      "start": 324.95,
+      "end": 325.351
+    },
+    {
+      "word": "as",
+      "start": 325.363,
+      "end": 325.463
+    },
+    {
+      "word": "a",
+      "start": 325.476,
+      "end": 325.525
+    },
+    {
+      "word": "physical",
+      "start": 325.538,
+      "end": 325.988
+    },
+    {
+      "word": "anchor",
+      "start": 326.0,
+      "end": 326.3
+    },
+    {
+      "word": "until",
+      "start": 326.313,
+      "end": 326.588
+    },
+    {
+      "word": "the",
+      "start": 326.601,
+      "end": 326.688
+    },
+    {
+      "word": "item",
+      "start": 326.7,
+      "end": 327.05
+    },
+    {
+      "word": "is",
+      "start": 327.175,
+      "end": 327.288
+    },
+    {
+      "word": "safely",
+      "start": 327.3,
+      "end": 327.725
+    },
+    {
+      "word": "in",
+      "start": 327.738,
+      "end": 327.825
+    },
+    {
+      "word": "hand",
+      "start": 327.838,
+      "end": 328.263
+    },
+    {
+      "word": "Trap",
+      "start": 328.732,
+      "end": 329.082
+    },
+    {
+      "word": "number",
+      "start": 329.094,
+      "end": 329.357
+    },
+    {
+      "word": "five",
+      "start": 329.369,
+      "end": 329.744
+    },
+    {
+      "word": "turns",
+      "start": 329.757,
+      "end": 330.094
+    },
+    {
+      "word": "small",
+      "start": 330.107,
+      "end": 330.507
+    },
+    {
+      "word": "ordinary",
+      "start": 330.857,
+      "end": 331.257
+    },
+    {
+      "word": "responsibilities",
+      "start": 331.269,
+      "end": 332.219
+    },
+    {
+      "word": "into",
+      "start": 332.232,
+      "end": 332.394
+    },
+    {
+      "word": "towering",
+      "start": 332.407,
+      "end": 332.907
+    },
+    {
+      "word": "emotional",
+      "start": 332.919,
+      "end": 333.444
+    },
+    {
+      "word": "monsters",
+      "start": 333.457,
+      "end": 334.007
+    },
+    {
+      "word": "micro-procrastination",
+      "start": 334.307,
+      "end": 335.519
+    },
+    {
+      "word": "better",
+      "start": 335.844,
+      "end": 336.057
+    },
+    {
+      "word": "known",
+      "start": 336.069,
+      "end": 336.382
+    },
+    {
+      "word": "as",
+      "start": 336.394,
+      "end": 336.494
+    },
+    {
+      "word": "the",
+      "start": 336.507,
+      "end": 336.607
+    },
+    {
+      "word": "two-minute",
+      "start": 336.619,
+      "end": 337.019
+    },
+    {
+      "word": "wall",
+      "start": 337.032,
+      "end": 337.307
+    },
+    {
+      "word": "Notice",
+      "start": 337.669,
+      "end": 338.107
+    },
+    {
+      "word": "how",
+      "start": 338.119,
+      "end": 338.269
+    },
+    {
+      "word": "writing",
+      "start": 338.282,
+      "end": 338.632
+    },
+    {
+      "word": "one",
+      "start": 338.644,
+      "end": 338.894
+    },
+    {
+      "word": "rough",
+      "start": 338.907,
+      "end": 339.144
+    },
+    {
+      "word": "paragraph",
+      "start": 339.157,
+      "end": 339.757
+    },
+    {
+      "word": "opening",
+      "start": 340.094,
+      "end": 340.394
+    },
+    {
+      "word": "a",
+      "start": 340.407,
+      "end": 340.457
+    },
+    {
+      "word": "tax",
+      "start": 340.469,
+      "end": 340.794
+    },
+    {
+      "word": "folder",
+      "start": 340.807,
+      "end": 341.182
+    },
+    {
+      "word": "or",
+      "start": 341.494,
+      "end": 341.607
+    },
+    {
+      "word": "washing",
+      "start": 341.619,
+      "end": 341.982
+    },
+    {
+      "word": "four",
+      "start": 341.994,
+      "end": 342.244
+    },
+    {
+      "word": "breakfast",
+      "start": 342.257,
+      "end": 342.669
+    },
+    {
+      "word": "dishes",
+      "start": 342.682,
+      "end": 342.994
+    },
+    {
+      "word": "feels",
+      "start": 343.007,
+      "end": 343.269
+    },
+    {
+      "word": "impossibly",
+      "start": 343.282,
+      "end": 343.944
+    },
+    {
+      "word": "heavy",
+      "start": 343.957,
+      "end": 344.269
+    },
+    {
+      "word": "before",
+      "start": 344.282,
+      "end": 344.657
+    },
+    {
+      "word": "you",
+      "start": 344.669,
+      "end": 344.769
+    },
+    {
+      "word": "begin",
+      "start": 344.782,
+      "end": 345.219
+    },
+    {
+      "word": "yet",
+      "start": 345.657,
+      "end": 345.769
+    },
+    {
+      "word": "surprisingly",
+      "start": 345.782,
+      "end": 346.482
+    },
+    {
+      "word": "effortless",
+      "start": 346.494,
+      "end": 346.969
+    },
+    {
+      "word": "two",
+      "start": 346.982,
+      "end": 347.194
+    },
+    {
+      "word": "minutes",
+      "start": 347.207,
+      "end": 347.544
+    },
+    {
+      "word": "after",
+      "start": 347.557,
+      "end": 347.844
+    },
+    {
+      "word": "you",
+      "start": 347.857,
+      "end": 347.944
+    },
+    {
+      "word": "start",
+      "start": 347.957,
+      "end": 348.232
+    },
+    {
+      "word": "moving",
+      "start": 348.244,
+      "end": 348.557
+    },
+    {
+      "word": "That",
+      "start": 348.919,
+      "end": 349.119
+    },
+    {
+      "word": "invisible",
+      "start": 349.132,
+      "end": 349.619
+    },
+    {
+      "word": "friction",
+      "start": 349.632,
+      "end": 350.107
+    },
+    {
+      "word": "comes",
+      "start": 350.132,
+      "end": 350.432
+    },
+    {
+      "word": "straight",
+      "start": 350.444,
+      "end": 350.794
+    },
+    {
+      "word": "from",
+      "start": 350.807,
+      "end": 350.944
+    },
+    {
+      "word": "your",
+      "start": 350.957,
+      "end": 351.082
+    },
+    {
+      "word": "amygdala",
+      "start": 351.094,
+      "end": 351.569
+    },
+    {
+      "word": "the",
+      "start": 351.919,
+      "end": 352.007
+    },
+    {
+      "word": "brain's",
+      "start": 352.019,
+      "end": 352.482
+    },
+    {
+      "word": "ancient",
+      "start": 352.519,
+      "end": 352.844
+    },
+    {
+      "word": "alarm",
+      "start": 352.857,
+      "end": 353.182
+    },
+    {
+      "word": "bell",
+      "start": 353.194,
+      "end": 353.457
+    },
+    {
+      "word": "for",
+      "start": 353.469,
+      "end": 353.619
+    },
+    {
+      "word": "perceived",
+      "start": 353.632,
+      "end": 354.094
+    },
+    {
+      "word": "threats",
+      "start": 354.107,
+      "end": 354.557
+    },
+    {
+      "word": "Whenever",
+      "start": 354.919,
+      "end": 355.307
+    },
+    {
+      "word": "an",
+      "start": 355.319,
+      "end": 355.419
+    },
+    {
+      "word": "upcoming",
+      "start": 355.432,
+      "end": 355.832
+    },
+    {
+      "word": "task",
+      "start": 355.844,
+      "end": 356.182
+    },
+    {
+      "word": "sounds",
+      "start": 356.194,
+      "end": 356.519
+    },
+    {
+      "word": "vague",
+      "start": 356.532,
+      "end": 356.994
+    },
+    {
+      "word": "oversized",
+      "start": 357.269,
+      "end": 357.932
+    },
+    {
+      "word": "or",
+      "start": 358.194,
+      "end": 358.294
+    },
+    {
+      "word": "vulnerable",
+      "start": 358.307,
+      "end": 358.807
+    },
+    {
+      "word": "to",
+      "start": 358.819,
+      "end": 358.869
+    },
+    {
+      "word": "judgment",
+      "start": 358.882,
+      "end": 359.394
+    },
+    {
+      "word": "like",
+      "start": 359.719,
+      "end": 359.832
+    },
+    {
+      "word": "finish",
+      "start": 359.844,
+      "end": 360.132
+    },
+    {
+      "word": "the",
+      "start": 360.144,
+      "end": 360.244
+    },
+    {
+      "word": "whole",
+      "start": 360.257,
+      "end": 360.519
+    },
+    {
+      "word": "presentation",
+      "start": 360.532,
+      "end": 361.357
+    },
+    {
+      "word": "or",
+      "start": 361.369,
+      "end": 361.482
+    },
+    {
+      "word": "fix",
+      "start": 361.494,
+      "end": 361.807
+    },
+    {
+      "word": "the",
+      "start": 361.819,
+      "end": 361.894
+    },
+    {
+      "word": "entire",
+      "start": 361.907,
+      "end": 362.407
+    },
+    {
+      "word": "website",
+      "start": 362.419,
+      "end": 362.907
+    },
+    {
+      "word": "your",
+      "start": 363.132,
+      "end": 363.244
+    },
+    {
+      "word": "amygdala",
+      "start": 363.257,
+      "end": 363.719
+    },
+    {
+      "word": "tags",
+      "start": 363.732,
+      "end": 364.094
+    },
+    {
+      "word": "the",
+      "start": 364.107,
+      "end": 364.194
+    },
+    {
+      "word": "blank",
+      "start": 364.207,
+      "end": 364.532
+    },
+    {
+      "word": "page",
+      "start": 364.544,
+      "end": 364.882
+    },
+    {
+      "word": "as",
+      "start": 364.932,
+      "end": 365.057
+    },
+    {
+      "word": "emotional",
+      "start": 365.069,
+      "end": 365.594
+    },
+    {
+      "word": "danger",
+      "start": 365.607,
+      "end": 366.119
+    },
+    {
+      "word": "and",
+      "start": 366.169,
+      "end": 366.257
+    },
+    {
+      "word": "fires",
+      "start": 366.269,
+      "end": 366.744
+    },
+    {
+      "word": "avoidance",
+      "start": 366.757,
+      "end": 367.232
+    },
+    {
+      "word": "stress",
+      "start": 367.244,
+      "end": 367.557
+    },
+    {
+      "word": "signals",
+      "start": 367.569,
+      "end": 368.094
+    },
+    {
+      "word": "Immediately",
+      "start": 368.457,
+      "end": 369.157
+    },
+    {
+      "word": "your",
+      "start": 369.232,
+      "end": 369.357
+    },
+    {
+      "word": "thumb",
+      "start": 369.369,
+      "end": 369.657
+    },
+    {
+      "word": "drifts",
+      "start": 369.669,
+      "end": 369.969
+    },
+    {
+      "word": "toward",
+      "start": 369.982,
+      "end": 370.257
+    },
+    {
+      "word": "safe",
+      "start": 370.269,
+      "end": 370.794
+    },
+    {
+      "word": "predictable",
+      "start": 371.007,
+      "end": 371.557
+    },
+    {
+      "word": "distractions",
+      "start": 371.569,
+      "end": 372.294
+    },
+    {
+      "word": "rewatching",
+      "start": 372.619,
+      "end": 373.132
+    },
+    {
+      "word": "short",
+      "start": 373.144,
+      "end": 373.457
+    },
+    {
+      "word": "clips",
+      "start": 373.469,
+      "end": 373.932
+    },
+    {
+      "word": "organizing",
+      "start": 374.219,
+      "end": 374.844
+    },
+    {
+      "word": "desktop",
+      "start": 374.857,
+      "end": 375.344
+    },
+    {
+      "word": "icons",
+      "start": 375.357,
+      "end": 375.932
+    },
+    {
+      "word": "or",
+      "start": 376.219,
+      "end": 376.394
+    },
+    {
+      "word": "opening",
+      "start": 376.407,
+      "end": 376.719
+    },
+    {
+      "word": "the",
+      "start": 376.732,
+      "end": 376.807
+    },
+    {
+      "word": "refrigerator",
+      "start": 376.819,
+      "end": 377.457
+    },
+    {
+      "word": "without",
+      "start": 377.482,
+      "end": 377.819
+    },
+    {
+      "word": "being",
+      "start": 377.832,
+      "end": 378.057
+    },
+    {
+      "word": "hungry",
+      "start": 378.069,
+      "end": 378.507
+    },
+    {
+      "word": "Those",
+      "start": 378.869,
+      "end": 379.144
+    },
+    {
+      "word": "micro-escapes",
+      "start": 379.157,
+      "end": 379.882
+    },
+    {
+      "word": "hand",
+      "start": 379.894,
+      "end": 380.169
+    },
+    {
+      "word": "your",
+      "start": 380.182,
+      "end": 380.257
+    },
+    {
+      "word": "brain",
+      "start": 380.269,
+      "end": 380.632
+    },
+    {
+      "word": "instant",
+      "start": 380.669,
+      "end": 381.007
+    },
+    {
+      "word": "zero-risk",
+      "start": 381.019,
+      "end": 381.582
+    },
+    {
+      "word": "relief",
+      "start": 381.594,
+      "end": 382.007
+    },
+    {
+      "word": "reinforcing",
+      "start": 382.332,
+      "end": 382.969
+    },
+    {
+      "word": "the",
+      "start": 382.982,
+      "end": 383.069
+    },
+    {
+      "word": "avoidance",
+      "start": 383.082,
+      "end": 383.607
+    },
+    {
+      "word": "habit",
+      "start": 383.619,
+      "end": 383.932
+    },
+    {
+      "word": "deeper",
+      "start": 383.944,
+      "end": 384.232
+    },
+    {
+      "word": "tomorrow",
+      "start": 384.244,
+      "end": 384.669
+    },
+    {
+      "word": "Neuroscientists",
+      "start": 385.032,
+      "end": 385.919
+    },
+    {
+      "word": "point",
+      "start": 385.932,
+      "end": 386.232
+    },
+    {
+      "word": "to",
+      "start": 386.244,
+      "end": 386.307
+    },
+    {
+      "word": "the",
+      "start": 386.319,
+      "end": 386.407
+    },
+    {
+      "word": "practical",
+      "start": 386.419,
+      "end": 387.007
+    },
+    {
+      "word": "override",
+      "start": 387.069,
+      "end": 387.582
+    },
+    {
+      "word": "called",
+      "start": 387.594,
+      "end": 387.844
+    },
+    {
+      "word": "the",
+      "start": 387.857,
+      "end": 387.932
+    },
+    {
+      "word": "Zeigarnik",
+      "start": 387.944,
+      "end": 388.507
+    },
+    {
+      "word": "loop",
+      "start": 388.519,
+      "end": 388.807
+    },
+    {
+      "word": "once",
+      "start": 389.207,
+      "end": 389.419
+    },
+    {
+      "word": "you",
+      "start": 389.432,
+      "end": 389.519
+    },
+    {
+      "word": "cross",
+      "start": 389.532,
+      "end": 389.919
+    },
+    {
+      "word": "roughly",
+      "start": 389.932,
+      "end": 390.244
+    },
+    {
+      "word": "two",
+      "start": 390.257,
+      "end": 390.494
+    },
+    {
+      "word": "minutes",
+      "start": 390.507,
+      "end": 390.819
+    },
+    {
+      "word": "on",
+      "start": 390.832,
+      "end": 390.957
+    },
+    {
+      "word": "a",
+      "start": 390.969,
+      "end": 391.019
+    },
+    {
+      "word": "ridiculously",
+      "start": 391.032,
+      "end": 391.794
+    },
+    {
+      "word": "small",
+      "start": 391.807,
+      "end": 392.182
+    },
+    {
+      "word": "physical",
+      "start": 392.194,
+      "end": 392.632
+    },
+    {
+      "word": "step",
+      "start": 392.644,
+      "end": 392.969
+    },
+    {
+      "word": "opening",
+      "start": 393.294,
+      "end": 393.582
+    },
+    {
+      "word": "the",
+      "start": 393.594,
+      "end": 393.669
+    },
+    {
+      "word": "blank",
+      "start": 393.682,
+      "end": 393.982
+    },
+    {
+      "word": "file",
+      "start": 393.994,
+      "end": 394.332
+    },
+    {
+      "word": "naming",
+      "start": 394.669,
+      "end": 394.957
+    },
+    {
+      "word": "it",
+      "start": 394.969,
+      "end": 395.044
+    },
+    {
+      "word": "cleanly",
+      "start": 395.057,
+      "end": 395.557
+    },
+    {
+      "word": "or",
+      "start": 395.869,
+      "end": 395.969
+    },
+    {
+      "word": "typing",
+      "start": 395.982,
+      "end": 396.344
+    },
+    {
+      "word": "one",
+      "start": 396.357,
+      "end": 396.482
+    },
+    {
+      "word": "imperfect",
+      "start": 396.494,
+      "end": 396.994
+    },
+    {
+      "word": "sentence",
+      "start": 397.007,
+      "end": 397.532
+    },
+    {
+      "word": "your",
+      "start": 398.119,
+      "end": 398.332
+    },
+    {
+      "word": "nervous",
+      "start": 398.344,
+      "end": 398.669
+    },
+    {
+      "word": "system",
+      "start": 398.682,
+      "end": 399.007
+    },
+    {
+      "word": "cancels",
+      "start": 399.019,
+      "end": 399.507
+    },
+    {
+      "word": "the",
+      "start": 399.519,
+      "end": 399.619
+    },
+    {
+      "word": "threat",
+      "start": 399.632,
+      "end": 399.869
+    },
+    {
+      "word": "alarm",
+      "start": 399.882,
+      "end": 400.307
+    },
+    {
+      "word": "and",
+      "start": 400.432,
+      "end": 400.557
+    },
+    {
+      "word": "recruits",
+      "start": 400.569,
+      "end": 401.032
+    },
+    {
+      "word": "completion",
+      "start": 401.044,
+      "end": 401.544
+    },
+    {
+      "word": "momentum",
+      "start": 401.557,
+      "end": 402.007
+    },
+    {
+      "word": "Never",
+      "start": 402.369,
+      "end": 402.732
+    },
+    {
+      "word": "wrestle",
+      "start": 402.744,
+      "end": 403.019
+    },
+    {
+      "word": "the",
+      "start": 403.032,
+      "end": 403.107
+    },
+    {
+      "word": "entire",
+      "start": 403.119,
+      "end": 403.632
+    },
+    {
+      "word": "mountain",
+      "start": 403.644,
+      "end": 403.982
+    },
+    {
+      "word": "at",
+      "start": 403.994,
+      "end": 404.094
+    },
+    {
+      "word": "once",
+      "start": 404.107,
+      "end": 404.469
+    },
+    {
+      "word": "gently",
+      "start": 404.719,
+      "end": 405.007
+    },
+    {
+      "word": "guide",
+      "start": 405.019,
+      "end": 405.344
+    },
+    {
+      "word": "your",
+      "start": 405.357,
+      "end": 405.444
+    },
+    {
+      "word": "amygdala",
+      "start": 405.457,
+      "end": 405.907
+    },
+    {
+      "word": "across",
+      "start": 405.919,
+      "end": 406.369
+    },
+    {
+      "word": "two",
+      "start": 406.382,
+      "end": 406.582
+    },
+    {
+      "word": "harmless",
+      "start": 406.594,
+      "end": 407.019
+    },
+    {
+      "word": "minutes",
+      "start": 407.032,
+      "end": 407.507
+    },
+    {
+      "word": "Trap",
+      "start": 407.98,
+      "end": 408.33
+    },
+    {
+      "word": "number",
+      "start": 408.342,
+      "end": 408.605
+    },
+    {
+      "word": "six",
+      "start": 408.617,
+      "end": 408.917
+    },
+    {
+      "word": "drains",
+      "start": 408.93,
+      "end": 409.292
+    },
+    {
+      "word": "your",
+      "start": 409.305,
+      "end": 409.405
+    },
+    {
+      "word": "focus",
+      "start": 409.417,
+      "end": 409.805
+    },
+    {
+      "word": "silently",
+      "start": 409.817,
+      "end": 410.267
+    },
+    {
+      "word": "across",
+      "start": 410.28,
+      "end": 410.667
+    },
+    {
+      "word": "the",
+      "start": 410.68,
+      "end": 410.78
+    },
+    {
+      "word": "afternoon",
+      "start": 410.792,
+      "end": 411.317
+    },
+    {
+      "word": "without",
+      "start": 411.342,
+      "end": 411.742
+    },
+    {
+      "word": "ringing",
+      "start": 411.755,
+      "end": 412.017
+    },
+    {
+      "word": "a",
+      "start": 412.03,
+      "end": 412.092
+    },
+    {
+      "word": "single",
+      "start": 412.105,
+      "end": 412.467
+    },
+    {
+      "word": "loud",
+      "start": 412.48,
+      "end": 412.755
+    },
+    {
+      "word": "bell",
+      "start": 412.767,
+      "end": 413.03
+    },
+    {
+      "word": "decision",
+      "start": 413.342,
+      "end": 413.78
+    },
+    {
+      "word": "fatigue",
+      "start": 413.792,
+      "end": 414.18
+    },
+    {
+      "word": "combined",
+      "start": 414.192,
+      "end": 414.68
+    },
+    {
+      "word": "with",
+      "start": 414.692,
+      "end": 414.805
+    },
+    {
+      "word": "too",
+      "start": 414.817,
+      "end": 415.08
+    },
+    {
+      "word": "many",
+      "start": 415.092,
+      "end": 415.417
+    },
+    {
+      "word": "mental",
+      "start": 415.43,
+      "end": 415.742
+    },
+    {
+      "word": "open",
+      "start": 415.755,
+      "end": 415.992
+    },
+    {
+      "word": "tabs",
+      "start": 416.005,
+      "end": 416.542
+    },
+    {
+      "word": "Every",
+      "start": 416.905,
+      "end": 417.217
+    },
+    {
+      "word": "tiny",
+      "start": 417.23,
+      "end": 417.63
+    },
+    {
+      "word": "unresolved",
+      "start": 417.642,
+      "end": 418.105
+    },
+    {
+      "word": "question",
+      "start": 418.117,
+      "end": 418.53
+    },
+    {
+      "word": "hovering",
+      "start": 418.542,
+      "end": 418.942
+    },
+    {
+      "word": "around",
+      "start": 418.955,
+      "end": 419.255
+    },
+    {
+      "word": "your",
+      "start": 419.267,
+      "end": 419.367
+    },
+    {
+      "word": "day",
+      "start": 419.38,
+      "end": 419.705
+    },
+    {
+      "word": "what",
+      "start": 419.792,
+      "end": 419.892
+    },
+    {
+      "word": "to",
+      "start": 419.905,
+      "end": 419.967
+    },
+    {
+      "word": "cook",
+      "start": 419.98,
+      "end": 420.167
+    },
+    {
+      "word": "for",
+      "start": 420.18,
+      "end": 420.317
+    },
+    {
+      "word": "dinner",
+      "start": 420.33,
+      "end": 420.63
+    },
+    {
+      "word": "whether",
+      "start": 420.98,
+      "end": 421.217
+    },
+    {
+      "word": "to",
+      "start": 421.23,
+      "end": 421.342
+    },
+    {
+      "word": "reply",
+      "start": 421.355,
+      "end": 421.742
+    },
+    {
+      "word": "to",
+      "start": 421.755,
+      "end": 421.855
+    },
+    {
+      "word": "that",
+      "start": 421.867,
+      "end": 422.055
+    },
+    {
+      "word": "text",
+      "start": 422.067,
+      "end": 422.38
+    },
+    {
+      "word": "tonight",
+      "start": 422.392,
+      "end": 422.767
+    },
+    {
+      "word": "which",
+      "start": 423.142,
+      "end": 423.305
+    },
+    {
+      "word": "task",
+      "start": 423.317,
+      "end": 423.642
+    },
+    {
+      "word": "deserves",
+      "start": 423.655,
+      "end": 424.017
+    },
+    {
+      "word": "the",
+      "start": 424.03,
+      "end": 424.105
+    },
+    {
+      "word": "next",
+      "start": 424.117,
+      "end": 424.442
+    },
+    {
+      "word": "hour",
+      "start": 424.455,
+      "end": 424.755
+    },
+    {
+      "word": "seventeen",
+      "start": 425.117,
+      "end": 425.605
+    },
+    {
+      "word": "half-read",
+      "start": 425.617,
+      "end": 426.067
+    },
+    {
+      "word": "browser",
+      "start": 426.08,
+      "end": 426.505
+    },
+    {
+      "word": "tabs",
+      "start": 426.517,
+      "end": 426.842
+    },
+    {
+      "word": "glowing",
+      "start": 426.855,
+      "end": 427.255
+    },
+    {
+      "word": "across",
+      "start": 427.267,
+      "end": 427.592
+    },
+    {
+      "word": "the",
+      "start": 427.605,
+      "end": 427.692
+    },
+    {
+      "word": "top",
+      "start": 427.705,
+      "end": 427.942
+    },
+    {
+      "word": "bar",
+      "start": 427.955,
+      "end": 428.23
+    },
+    {
+      "word": "quietly",
+      "start": 428.63,
+      "end": 429.155
+    },
+    {
+      "word": "rents",
+      "start": 429.167,
+      "end": 429.392
+    },
+    {
+      "word": "precious",
+      "start": 429.405,
+      "end": 429.817
+    },
+    {
+      "word": "slots",
+      "start": 429.83,
+      "end": 430.205
+    },
+    {
+      "word": "inside",
+      "start": 430.217,
+      "end": 430.667
+    },
+    {
+      "word": "your",
+      "start": 430.68,
+      "end": 430.767
+    },
+    {
+      "word": "prefrontal",
+      "start": 430.78,
+      "end": 431.255
+    },
+    {
+      "word": "cortex",
+      "start": 431.267,
+      "end": 431.892
+    },
+    {
+      "word": "Cognitive",
+      "start": 432.255,
+      "end": 432.805
+    },
+    {
+      "word": "scientists",
+      "start": 432.817,
+      "end": 433.405
+    },
+    {
+      "word": "compare",
+      "start": 433.417,
+      "end": 433.83
+    },
+    {
+      "word": "active",
+      "start": 433.842,
+      "end": 434.18
+    },
+    {
+      "word": "working",
+      "start": 434.192,
+      "end": 434.542
+    },
+    {
+      "word": "memory",
+      "start": 434.555,
+      "end": 434.88
+    },
+    {
+      "word": "to",
+      "start": 434.892,
+      "end": 435.017
+    },
+    {
+      "word": "a",
+      "start": 435.03,
+      "end": 435.117
+    },
+    {
+      "word": "small",
+      "start": 435.13,
+      "end": 435.555
+    },
+    {
+      "word": "wooden",
+      "start": 435.567,
+      "end": 435.805
+    },
+    {
+      "word": "desk",
+      "start": 435.817,
+      "end": 436.217
+    },
+    {
+      "word": "place",
+      "start": 436.492,
+      "end": 436.817
+    },
+    {
+      "word": "three",
+      "start": 436.83,
+      "end": 437.205
+    },
+    {
+      "word": "or",
+      "start": 437.28,
+      "end": 437.43
+    },
+    {
+      "word": "four",
+      "start": 437.442,
+      "end": 437.755
+    },
+    {
+      "word": "clear",
+      "start": 437.767,
+      "end": 438.067
+    },
+    {
+      "word": "items",
+      "start": 438.08,
+      "end": 438.392
+    },
+    {
+      "word": "on",
+      "start": 438.405,
+      "end": 438.542
+    },
+    {
+      "word": "top",
+      "start": 438.555,
+      "end": 438.955
+    },
+    {
+      "word": "and",
+      "start": 439.33,
+      "end": 439.455
+    },
+    {
+      "word": "reasoning",
+      "start": 439.467,
+      "end": 439.83
+    },
+    {
+      "word": "stays",
+      "start": 439.842,
+      "end": 440.142
+    },
+    {
+      "word": "crisp",
+      "start": 440.155,
+      "end": 440.605
+    },
+    {
+      "word": "calm",
+      "start": 440.842,
+      "end": 441.292
+    },
+    {
+      "word": "and",
+      "start": 441.63,
+      "end": 441.68
+    },
+    {
+      "word": "creative",
+      "start": 441.692,
+      "end": 442.205
+    },
+    {
+      "word": "Pile",
+      "start": 442.567,
+      "end": 442.842
+    },
+    {
+      "word": "fifteen",
+      "start": 442.855,
+      "end": 443.355
+    },
+    {
+      "word": "incomplete",
+      "start": 443.392,
+      "end": 443.98
+    },
+    {
+      "word": "micro-choices",
+      "start": 443.992,
+      "end": 444.817
+    },
+    {
+      "word": "onto",
+      "start": 444.842,
+      "end": 445.105
+    },
+    {
+      "word": "the",
+      "start": 445.117,
+      "end": 445.192
+    },
+    {
+      "word": "exact",
+      "start": 445.205,
+      "end": 445.692
+    },
+    {
+      "word": "same",
+      "start": 445.705,
+      "end": 445.967
+    },
+    {
+      "word": "surface",
+      "start": 445.98,
+      "end": 446.517
+    },
+    {
+      "word": "and",
+      "start": 446.742,
+      "end": 446.842
+    },
+    {
+      "word": "judgment",
+      "start": 446.855,
+      "end": 447.242
+    },
+    {
+      "word": "quietly",
+      "start": 447.255,
+      "end": 447.755
+    },
+    {
+      "word": "collapses",
+      "start": 447.767,
+      "end": 448.367
+    },
+    {
+      "word": "from",
+      "start": 448.38,
+      "end": 448.542
+    },
+    {
+      "word": "cognitive",
+      "start": 448.555,
+      "end": 449.042
+    },
+    {
+      "word": "clutter",
+      "start": 449.055,
+      "end": 449.455
+    },
+    {
+      "word": "By",
+      "start": 449.817,
+      "end": 450.03
+    },
+    {
+      "word": "four",
+      "start": 450.042,
+      "end": 450.292
+    },
+    {
+      "word": "PM",
+      "start": 450.305,
+      "end": 450.805
+    },
+    {
+      "word": "people",
+      "start": 451.067,
+      "end": 451.417
+    },
+    {
+      "word": "buried",
+      "start": 451.43,
+      "end": 451.805
+    },
+    {
+      "word": "under",
+      "start": 451.817,
+      "end": 452.005
+    },
+    {
+      "word": "decision",
+      "start": 452.017,
+      "end": 452.43
+    },
+    {
+      "word": "fatigue",
+      "start": 452.442,
+      "end": 452.867
+    },
+    {
+      "word": "do",
+      "start": 452.88,
+      "end": 452.98
+    },
+    {
+      "word": "not",
+      "start": 452.992,
+      "end": 453.217
+    },
+    {
+      "word": "feel",
+      "start": 453.23,
+      "end": 453.467
+    },
+    {
+      "word": "physically",
+      "start": 453.48,
+      "end": 453.917
+    },
+    {
+      "word": "exhausted",
+      "start": 453.93,
+      "end": 454.505
+    },
+    {
+      "word": "like",
+      "start": 454.517,
+      "end": 454.705
+    },
+    {
+      "word": "running",
+      "start": 454.73,
+      "end": 455.005
+    },
+    {
+      "word": "a",
+      "start": 455.017,
+      "end": 455.055
+    },
+    {
+      "word": "marathon",
+      "start": 455.067,
+      "end": 455.655
+    },
+    {
+      "word": "instead",
+      "start": 456.042,
+      "end": 456.542
+    },
+    {
+      "word": "their",
+      "start": 456.867,
+      "end": 457.005
+    },
+    {
+      "word": "willpower",
+      "start": 457.017,
+      "end": 457.567
+    },
+    {
+      "word": "battery",
+      "start": 457.58,
+      "end": 457.98
+    },
+    {
+      "word": "hits",
+      "start": 457.992,
+      "end": 458.242
+    },
+    {
+      "word": "single",
+      "start": 458.255,
+      "end": 458.555
+    },
+    {
+      "word": "digits",
+      "start": 458.567,
+      "end": 459.03
+    },
+    {
+      "word": "pushing",
+      "start": 459.305,
+      "end": 459.63
+    },
+    {
+      "word": "them",
+      "start": 459.642,
+      "end": 459.78
+    },
+    {
+      "word": "toward",
+      "start": 459.792,
+      "end": 460.067
+    },
+    {
+      "word": "impulse",
+      "start": 460.117,
+      "end": 460.53
+    },
+    {
+      "word": "snacks",
+      "start": 460.542,
+      "end": 461.067
+    },
+    {
+      "word": "mindless",
+      "start": 461.205,
+      "end": 461.605
+    },
+    {
+      "word": "scrolling",
+      "start": 461.617,
+      "end": 462.105
+    },
+    {
+      "word": "and",
+      "start": 462.417,
+      "end": 462.467
+    },
+    {
+      "word": "short",
+      "start": 462.48,
+      "end": 462.792
+    },
+    {
+      "word": "tempers",
+      "start": 462.805,
+      "end": 463.217
+    },
+    {
+      "word": "over",
+      "start": 463.23,
+      "end": 463.417
+    },
+    {
+      "word": "tiny",
+      "start": 463.43,
+      "end": 463.742
+    },
+    {
+      "word": "delays",
+      "start": 463.755,
+      "end": 464.28
+    },
+    {
+      "word": "Even",
+      "start": 464.642,
+      "end": 464.93
+    },
+    {
+      "word": "finishing",
+      "start": 464.942,
+      "end": 465.392
+    },
+    {
+      "word": "small",
+      "start": 465.405,
+      "end": 465.805
+    },
+    {
+      "word": "errands",
+      "start": 465.817,
+      "end": 466.13
+    },
+    {
+      "word": "stays",
+      "start": 466.142,
+      "end": 466.467
+    },
+    {
+      "word": "tiring",
+      "start": 466.48,
+      "end": 466.942
+    },
+    {
+      "word": "if",
+      "start": 466.967,
+      "end": 467.067
+    },
+    {
+      "word": "you",
+      "start": 467.08,
+      "end": 467.155
+    },
+    {
+      "word": "never",
+      "start": 467.167,
+      "end": 467.405
+    },
+    {
+      "word": "check",
+      "start": 467.417,
+      "end": 467.667
+    },
+    {
+      "word": "them",
+      "start": 467.68,
+      "end": 467.805
+    },
+    {
+      "word": "off",
+      "start": 467.817,
+      "end": 468.03
+    },
+    {
+      "word": "visibly",
+      "start": 468.042,
+      "end": 468.517
+    },
+    {
+      "word": "because",
+      "start": 468.742,
+      "end": 469.042
+    },
+    {
+      "word": "your",
+      "start": 469.055,
+      "end": 469.167
+    },
+    {
+      "word": "brain",
+      "start": 469.18,
+      "end": 469.63
+    },
+    {
+      "word": "keeps",
+      "start": 469.642,
+      "end": 469.892
+    },
+    {
+      "word": "pinging",
+      "start": 469.905,
+      "end": 470.23
+    },
+    {
+      "word": "background",
+      "start": 470.242,
+      "end": 470.755
+    },
+    {
+      "word": "reminders",
+      "start": 470.767,
+      "end": 471.392
+    },
+    {
+      "word": "every",
+      "start": 471.492,
+      "end": 471.692
+    },
+    {
+      "word": "five",
+      "start": 471.705,
+      "end": 472.03
+    },
+    {
+      "word": "minutes",
+      "start": 472.042,
+      "end": 472.492
+    },
+    {
+      "word": "Capture",
+      "start": 472.855,
+      "end": 473.417
+    },
+    {
+      "word": "every",
+      "start": 473.43,
+      "end": 473.705
+    },
+    {
+      "word": "open",
+      "start": 473.717,
+      "end": 473.98
+    },
+    {
+      "word": "loop",
+      "start": 473.992,
+      "end": 474.217
+    },
+    {
+      "word": "onto",
+      "start": 474.242,
+      "end": 474.492
+    },
+    {
+      "word": "one",
+      "start": 474.505,
+      "end": 474.73
+    },
+    {
+      "word": "paper",
+      "start": 474.742,
+      "end": 475.105
+    },
+    {
+      "word": "list",
+      "start": 475.117,
+      "end": 475.43
+    },
+    {
+      "word": "limit",
+      "start": 475.667,
+      "end": 475.917
+    },
+    {
+      "word": "browser",
+      "start": 475.93,
+      "end": 476.317
+    },
+    {
+      "word": "windows",
+      "start": 476.33,
+      "end": 476.692
+    },
+    {
+      "word": "to",
+      "start": 476.705,
+      "end": 476.78
+    },
+    {
+      "word": "two",
+      "start": 476.792,
+      "end": 477.08
+    },
+    {
+      "word": "focused",
+      "start": 477.092,
+      "end": 477.517
+    },
+    {
+      "word": "tabs",
+      "start": 477.53,
+      "end": 478.042
+    },
+    {
+      "word": "and",
+      "start": 478.217,
+      "end": 478.342
+    },
+    {
+      "word": "guard",
+      "start": 478.355,
+      "end": 478.68
+    },
+    {
+      "word": "peak",
+      "start": 478.692,
+      "end": 478.93
+    },
+    {
+      "word": "morning",
+      "start": 478.942,
+      "end": 479.23
+    },
+    {
+      "word": "decision",
+      "start": 479.242,
+      "end": 479.68
+    },
+    {
+      "word": "energy",
+      "start": 479.692,
+      "end": 480.017
+    },
+    {
+      "word": "strictly",
+      "start": 480.03,
+      "end": 480.492
+    },
+    {
+      "word": "for",
+      "start": 480.505,
+      "end": 480.63
+    },
+    {
+      "word": "meaningful",
+      "start": 480.642,
+      "end": 481.18
+    },
+    {
+      "word": "creative",
+      "start": 481.192,
+      "end": 481.642
+    },
+    {
+      "word": "work",
+      "start": 481.655,
+      "end": 482.005
+    },
+    {
+      "word": "before",
+      "start": 482.055,
+      "end": 482.405
+    },
+    {
+      "word": "trivial",
+      "start": 482.417,
+      "end": 482.83
+    },
+    {
+      "word": "trivia",
+      "start": 482.842,
+      "end": 483.292
+    },
+    {
+      "word": "eats",
+      "start": 483.305,
+      "end": 483.517
+    },
+    {
+      "word": "the",
+      "start": 483.53,
+      "end": 483.63
+    },
+    {
+      "word": "battery",
+      "start": 483.642,
+      "end": 484.117
+    },
+    {
+      "word": "Trap",
+      "start": 484.588,
+      "end": 484.925
+    },
+    {
+      "word": "number",
+      "start": 484.938,
+      "end": 485.2
+    },
+    {
+      "word": "seven",
+      "start": 485.213,
+      "end": 485.55
+    },
+    {
+      "word": "closes",
+      "start": 485.563,
+      "end": 486.013
+    },
+    {
+      "word": "the",
+      "start": 486.025,
+      "end": 486.113
+    },
+    {
+      "word": "entire",
+      "start": 486.125,
+      "end": 486.688
+    },
+    {
+      "word": "vicious",
+      "start": 486.7,
+      "end": 487.013
+    },
+    {
+      "word": "circle",
+      "start": 487.025,
+      "end": 487.375
+    },
+    {
+      "word": "late",
+      "start": 487.388,
+      "end": 487.563
+    },
+    {
+      "word": "at",
+      "start": 487.575,
+      "end": 487.65
+    },
+    {
+      "word": "night",
+      "start": 487.663,
+      "end": 487.925
+    },
+    {
+      "word": "pushing",
+      "start": 488.288,
+      "end": 488.65
+    },
+    {
+      "word": "all",
+      "start": 488.663,
+      "end": 488.813
+    },
+    {
+      "word": "six",
+      "start": 488.825,
+      "end": 489.125
+    },
+    {
+      "word": "morning",
+      "start": 489.138,
+      "end": 489.4
+    },
+    {
+      "word": "traps",
+      "start": 489.413,
+      "end": 489.788
+    },
+    {
+      "word": "straight",
+      "start": 489.8,
+      "end": 490.1
+    },
+    {
+      "word": "into",
+      "start": 490.113,
+      "end": 490.275
+    },
+    {
+      "word": "tomorrow",
+      "start": 490.288,
+      "end": 490.713
+    },
+    {
+      "word": "before",
+      "start": 490.725,
+      "end": 491.075
+    },
+    {
+      "word": "you",
+      "start": 491.088,
+      "end": 491.213
+    },
+    {
+      "word": "even",
+      "start": 491.225,
+      "end": 491.463
+    },
+    {
+      "word": "fall",
+      "start": 491.475,
+      "end": 491.713
+    },
+    {
+      "word": "asleep",
+      "start": 491.725,
+      "end": 492.163
+    },
+    {
+      "word": "revenge",
+      "start": 492.575,
+      "end": 492.913
+    },
+    {
+      "word": "bedtime",
+      "start": 492.938,
+      "end": 493.4
+    },
+    {
+      "word": "procrastination",
+      "start": 493.413,
+      "end": 494.275
+    },
+    {
+      "word": "Picture",
+      "start": 494.638,
+      "end": 495.013
+    },
+    {
+      "word": "those",
+      "start": 495.025,
+      "end": 495.25
+    },
+    {
+      "word": "rare",
+      "start": 495.263,
+      "end": 495.475
+    },
+    {
+      "word": "quiet",
+      "start": 495.488,
+      "end": 495.85
+    },
+    {
+      "word": "hours",
+      "start": 495.863,
+      "end": 496.163
+    },
+    {
+      "word": "near",
+      "start": 496.175,
+      "end": 496.388
+    },
+    {
+      "word": "midnight",
+      "start": 496.4,
+      "end": 496.825
+    },
+    {
+      "word": "when",
+      "start": 496.838,
+      "end": 496.925
+    },
+    {
+      "word": "the",
+      "start": 496.938,
+      "end": 497.025
+    },
+    {
+      "word": "outside",
+      "start": 497.038,
+      "end": 497.55
+    },
+    {
+      "word": "world",
+      "start": 497.563,
+      "end": 497.925
+    },
+    {
+      "word": "finally",
+      "start": 497.938,
+      "end": 498.413
+    },
+    {
+      "word": "goes",
+      "start": 498.425,
+      "end": 498.688
+    },
+    {
+      "word": "silent",
+      "start": 498.7,
+      "end": 499.163
+    },
+    {
+      "word": "nobody",
+      "start": 499.55,
+      "end": 499.875
+    },
+    {
+      "word": "messaging",
+      "start": 499.888,
+      "end": 500.463
+    },
+    {
+      "word": "no",
+      "start": 500.775,
+      "end": 500.95
+    },
+    {
+      "word": "meetings",
+      "start": 500.963,
+      "end": 501.5
+    },
+    {
+      "word": "no",
+      "start": 501.663,
+      "end": 501.875
+    },
+    {
+      "word": "urgent",
+      "start": 501.888,
+      "end": 502.175
+    },
+    {
+      "word": "errands",
+      "start": 502.188,
+      "end": 502.613
+    },
+    {
+      "word": "no",
+      "start": 502.813,
+      "end": 502.988
+    },
+    {
+      "word": "buzzing",
+      "start": 503.0,
+      "end": 503.288
+    },
+    {
+      "word": "alarm",
+      "start": 503.3,
+      "end": 503.625
+    },
+    {
+      "word": "yet",
+      "start": 503.638,
+      "end": 503.913
+    },
+    {
+      "word": "If",
+      "start": 504.275,
+      "end": 504.45
+    },
+    {
+      "word": "your",
+      "start": 504.463,
+      "end": 504.55
+    },
+    {
+      "word": "daytime",
+      "start": 504.563,
+      "end": 505.05
+    },
+    {
+      "word": "schedule",
+      "start": 505.063,
+      "end": 505.438
+    },
+    {
+      "word": "felt",
+      "start": 505.45,
+      "end": 505.8
+    },
+    {
+      "word": "rushed",
+      "start": 505.813,
+      "end": 506.225
+    },
+    {
+      "word": "reactive",
+      "start": 506.525,
+      "end": 507.063
+    },
+    {
+      "word": "or",
+      "start": 507.525,
+      "end": 507.675
+    },
+    {
+      "word": "owned",
+      "start": 507.7,
+      "end": 507.913
+    },
+    {
+      "word": "by",
+      "start": 507.925,
+      "end": 508.1
+    },
+    {
+      "word": "everybody",
+      "start": 508.138,
+      "end": 508.675
+    },
+    {
+      "word": "else's",
+      "start": 508.688,
+      "end": 509.0
+    },
+    {
+      "word": "priorities",
+      "start": 509.013,
+      "end": 509.725
+    },
+    {
+      "word": "your",
+      "start": 509.875,
+      "end": 509.988
+    },
+    {
+      "word": "tired",
+      "start": 510.0,
+      "end": 510.375
+    },
+    {
+      "word": "brain",
+      "start": 510.388,
+      "end": 510.713
+    },
+    {
+      "word": "stubbornly",
+      "start": 510.725,
+      "end": 511.263
+    },
+    {
+      "word": "refuses",
+      "start": 511.275,
+      "end": 511.813
+    },
+    {
+      "word": "to",
+      "start": 511.825,
+      "end": 511.913
+    },
+    {
+      "word": "surrender",
+      "start": 511.925,
+      "end": 512.45
+    },
+    {
+      "word": "its",
+      "start": 512.463,
+      "end": 512.588
+    },
+    {
+      "word": "only",
+      "start": 512.675,
+      "end": 512.975
+    },
+    {
+      "word": "remaining",
+      "start": 512.988,
+      "end": 513.5
+    },
+    {
+      "word": "hours",
+      "start": 513.513,
+      "end": 513.825
+    },
+    {
+      "word": "of",
+      "start": 513.838,
+      "end": 513.95
+    },
+    {
+      "word": "pure",
+      "start": 513.963,
+      "end": 514.238
+    },
+    {
+      "word": "personal",
+      "start": 514.25,
+      "end": 514.688
+    },
+    {
+      "word": "freedom",
+      "start": 514.7,
+      "end": 515.138
+    },
+    {
+      "word": "to",
+      "start": 515.163,
+      "end": 515.263
+    },
+    {
+      "word": "unconscious",
+      "start": 515.275,
+      "end": 515.875
+    },
+    {
+      "word": "sleep",
+      "start": 515.888,
+      "end": 516.288
+    },
+    {
+      "word": "So",
+      "start": 516.65,
+      "end": 516.925
+    },
+    {
+      "word": "even",
+      "start": 516.938,
+      "end": 517.138
+    },
+    {
+      "word": "with",
+      "start": 517.15,
+      "end": 517.288
+    },
+    {
+      "word": "stinging",
+      "start": 517.3,
+      "end": 517.713
+    },
+    {
+      "word": "eyes",
+      "start": 517.725,
+      "end": 518.0
+    },
+    {
+      "word": "and",
+      "start": 518.013,
+      "end": 518.088
+    },
+    {
+      "word": "heavy",
+      "start": 518.1,
+      "end": 518.413
+    },
+    {
+      "word": "eyelids",
+      "start": 518.425,
+      "end": 518.925
+    },
+    {
+      "word": "you",
+      "start": 519.1,
+      "end": 519.188
+    },
+    {
+      "word": "hit",
+      "start": 519.2,
+      "end": 519.35
+    },
+    {
+      "word": "play",
+      "start": 519.363,
+      "end": 519.663
+    },
+    {
+      "word": "on",
+      "start": 519.675,
+      "end": 519.788
+    },
+    {
+      "word": "just",
+      "start": 519.8,
+      "end": 520.063
+    },
+    {
+      "word": "one",
+      "start": 520.075,
+      "end": 520.2
+    },
+    {
+      "word": "more",
+      "start": 520.213,
+      "end": 520.463
+    },
+    {
+      "word": "episode",
+      "start": 520.475,
+      "end": 520.975
+    },
+    {
+      "word": "launch",
+      "start": 521.3,
+      "end": 521.513
+    },
+    {
+      "word": "one",
+      "start": 521.525,
+      "end": 521.675
+    },
+    {
+      "word": "more",
+      "start": 521.688,
+      "end": 521.875
+    },
+    {
+      "word": "game",
+      "start": 521.888,
+      "end": 522.25
+    },
+    {
+      "word": "or",
+      "start": 522.638,
+      "end": 522.725
+    },
+    {
+      "word": "refresh",
+      "start": 522.738,
+      "end": 523.138
+    },
+    {
+      "word": "one",
+      "start": 523.15,
+      "end": 523.338
+    },
+    {
+      "word": "more",
+      "start": 523.35,
+      "end": 523.525
+    },
+    {
+      "word": "feed",
+      "start": 523.538,
+      "end": 523.85
+    },
+    {
+      "word": "until",
+      "start": 523.863,
+      "end": 524.15
+    },
+    {
+      "word": "one",
+      "start": 524.163,
+      "end": 524.325
+    },
+    {
+      "word": "thirty",
+      "start": 524.338,
+      "end": 524.675
+    },
+    {
+      "word": "in",
+      "start": 524.688,
+      "end": 524.763
+    },
+    {
+      "word": "the",
+      "start": 524.775,
+      "end": 524.838
+    },
+    {
+      "word": "morning",
+      "start": 524.85,
+      "end": 525.213
+    },
+    {
+      "word": "You",
+      "start": 525.575,
+      "end": 525.763
+    },
+    {
+      "word": "steal",
+      "start": 525.775,
+      "end": 526.075
+    },
+    {
+      "word": "ninety",
+      "start": 526.088,
+      "end": 526.363
+    },
+    {
+      "word": "minutes",
+      "start": 526.375,
+      "end": 526.7
+    },
+    {
+      "word": "directly",
+      "start": 526.713,
+      "end": 527.213
+    },
+    {
+      "word": "from",
+      "start": 527.225,
+      "end": 527.388
+    },
+    {
+      "word": "deep",
+      "start": 527.4,
+      "end": 527.613
+    },
+    {
+      "word": "restorative",
+      "start": 527.625,
+      "end": 528.2
+    },
+    {
+      "word": "sleep",
+      "start": 528.213,
+      "end": 528.588
+    },
+    {
+      "word": "simply",
+      "start": 528.6,
+      "end": 528.95
+    },
+    {
+      "word": "to",
+      "start": 528.963,
+      "end": 529.063
+    },
+    {
+      "word": "reclaim",
+      "start": 529.075,
+      "end": 529.538
+    },
+    {
+      "word": "emotional",
+      "start": 529.563,
+      "end": 530.1
+    },
+    {
+      "word": "control",
+      "start": 530.113,
+      "end": 530.5
+    },
+    {
+      "word": "tonight",
+      "start": 530.513,
+      "end": 530.925
+    },
+    {
+      "word": "Then",
+      "start": 531.288,
+      "end": 531.538
+    },
+    {
+      "word": "what",
+      "start": 531.55,
+      "end": 531.663
+    },
+    {
+      "word": "happens",
+      "start": 531.675,
+      "end": 531.988
+    },
+    {
+      "word": "at",
+      "start": 532.0,
+      "end": 532.063
+    },
+    {
+      "word": "sunrise",
+      "start": 532.075,
+      "end": 532.75
+    },
+    {
+      "word": "Shorter",
+      "start": 533.113,
+      "end": 533.538
+    },
+    {
+      "word": "deep",
+      "start": 533.55,
+      "end": 533.763
+    },
+    {
+      "word": "sleep",
+      "start": 533.775,
+      "end": 534.063
+    },
+    {
+      "word": "strengthens",
+      "start": 534.075,
+      "end": 534.625
+    },
+    {
+      "word": "tomorrow's",
+      "start": 534.638,
+      "end": 535.113
+    },
+    {
+      "word": "snooze",
+      "start": 535.125,
+      "end": 535.45
+    },
+    {
+      "word": "button",
+      "start": 535.463,
+      "end": 535.838
+    },
+    {
+      "word": "weaker",
+      "start": 536.175,
+      "end": 536.463
+    },
+    {
+      "word": "willpower",
+      "start": 536.475,
+      "end": 536.988
+    },
+    {
+      "word": "drags",
+      "start": 537.0,
+      "end": 537.35
+    },
+    {
+      "word": "you",
+      "start": 537.363,
+      "end": 537.425
+    },
+    {
+      "word": "back",
+      "start": 537.438,
+      "end": 537.7
+    },
+    {
+      "word": "to",
+      "start": 537.713,
+      "end": 537.788
+    },
+    {
+      "word": "morning",
+      "start": 537.8,
+      "end": 538.088
+    },
+    {
+      "word": "phone",
+      "start": 538.1,
+      "end": 538.363
+    },
+    {
+      "word": "scrolling",
+      "start": 538.375,
+      "end": 538.863
+    },
+    {
+      "word": "urgent",
+      "start": 539.213,
+      "end": 539.5
+    },
+    {
+      "word": "caffeine",
+      "start": 539.513,
+      "end": 540.05
+    },
+    {
+      "word": "masks",
+      "start": 540.063,
+      "end": 540.388
+    },
+    {
+      "word": "the",
+      "start": 540.4,
+      "end": 540.488
+    },
+    {
+      "word": "sluggish",
+      "start": 540.5,
+      "end": 540.9
+    },
+    {
+      "word": "fog",
+      "start": 540.913,
+      "end": 541.238
+    },
+    {
+      "word": "mental",
+      "start": 541.538,
+      "end": 541.875
+    },
+    {
+      "word": "open",
+      "start": 541.888,
+      "end": 542.125
+    },
+    {
+      "word": "tabs",
+      "start": 542.138,
+      "end": 542.425
+    },
+    {
+      "word": "pile",
+      "start": 542.438,
+      "end": 542.7
+    },
+    {
+      "word": "sky-high",
+      "start": 542.713,
+      "end": 543.313
+    },
+    {
+      "word": "and",
+      "start": 543.613,
+      "end": 543.725
+    },
+    {
+      "word": "midnight",
+      "start": 543.738,
+      "end": 544.125
+    },
+    {
+      "word": "revenge",
+      "start": 544.138,
+      "end": 544.488
+    },
+    {
+      "word": "strikes",
+      "start": 544.5,
+      "end": 544.85
+    },
+    {
+      "word": "again",
+      "start": 544.863,
+      "end": 545.113
+    },
+    {
+      "word": "like",
+      "start": 545.125,
+      "end": 545.263
+    },
+    {
+      "word": "clockwork",
+      "start": 545.275,
+      "end": 545.85
+    },
+    {
+      "word": "Breaking",
+      "start": 546.213,
+      "end": 546.638
+    },
+    {
+      "word": "a",
+      "start": 546.65,
+      "end": 546.7
+    },
+    {
+      "word": "seven-trap",
+      "start": 546.713,
+      "end": 547.3
+    },
+    {
+      "word": "cycle",
+      "start": 547.313,
+      "end": 547.725
+    },
+    {
+      "word": "does",
+      "start": 547.75,
+      "end": 547.913
+    },
+    {
+      "word": "not",
+      "start": 547.925,
+      "end": 548.188
+    },
+    {
+      "word": "require",
+      "start": 548.2,
+      "end": 548.663
+    },
+    {
+      "word": "superhuman",
+      "start": 548.675,
+      "end": 549.275
+    },
+    {
+      "word": "willpower",
+      "start": 549.288,
+      "end": 549.888
+    },
+    {
+      "word": "or",
+      "start": 550.05,
+      "end": 550.2
+    },
+    {
+      "word": "waking",
+      "start": 550.213,
+      "end": 550.55
+    },
+    {
+      "word": "up",
+      "start": 550.563,
+      "end": 550.713
+    },
+    {
+      "word": "at",
+      "start": 550.725,
+      "end": 550.8
+    },
+    {
+      "word": "four",
+      "start": 550.813,
+      "end": 551.138
+    },
+    {
+      "word": "AM",
+      "start": 551.15,
+      "end": 551.538
+    },
+    {
+      "word": "Fix",
+      "start": 551.9,
+      "end": 552.225
+    },
+    {
+      "word": "the",
+      "start": 552.238,
+      "end": 552.313
+    },
+    {
+      "word": "environment",
+      "start": 552.325,
+      "end": 552.925
+    },
+    {
+      "word": "once",
+      "start": 552.938,
+      "end": 553.15
+    },
+    {
+      "word": "tonight",
+      "start": 553.163,
+      "end": 553.55
+    },
+    {
+      "word": "dim",
+      "start": 553.963,
+      "end": 554.15
+    },
+    {
+      "word": "harsh",
+      "start": 554.163,
+      "end": 554.463
+    },
+    {
+      "word": "lights",
+      "start": 554.475,
+      "end": 554.825
+    },
+    {
+      "word": "thirty",
+      "start": 554.838,
+      "end": 555.1
+    },
+    {
+      "word": "minutes",
+      "start": 555.113,
+      "end": 555.45
+    },
+    {
+      "word": "early",
+      "start": 555.475,
+      "end": 555.85
+    },
+    {
+      "word": "charge",
+      "start": 556.15,
+      "end": 556.438
+    },
+    {
+      "word": "your",
+      "start": 556.45,
+      "end": 556.55
+    },
+    {
+      "word": "phone",
+      "start": 556.563,
+      "end": 556.9
+    },
+    {
+      "word": "outside",
+      "start": 556.913,
+      "end": 557.4
+    },
+    {
+      "word": "arm's",
+      "start": 557.413,
+      "end": 557.725
+    },
+    {
+      "word": "reach",
+      "start": 557.738,
+      "end": 558.1
+    },
+    {
+      "word": "leave",
+      "start": 558.4,
+      "end": 558.55
+    },
+    {
+      "word": "one",
+      "start": 558.563,
+      "end": 558.738
+    },
+    {
+      "word": "full",
+      "start": 558.75,
+      "end": 559.05
+    },
+    {
+      "word": "water",
+      "start": 559.063,
+      "end": 559.35
+    },
+    {
+      "word": "glass",
+      "start": 559.363,
+      "end": 559.688
+    },
+    {
+      "word": "waiting",
+      "start": 559.7,
+      "end": 560.0
+    },
+    {
+      "word": "by",
+      "start": 560.013,
+      "end": 560.15
+    },
+    {
+      "word": "the",
+      "start": 560.163,
+      "end": 560.238
+    },
+    {
+      "word": "sink",
+      "start": 560.25,
+      "end": 560.625
+    },
+    {
+      "word": "and",
+      "start": 561.038,
+      "end": 561.113
+    },
+    {
+      "word": "jot",
+      "start": 561.125,
+      "end": 561.363
+    },
+    {
+      "word": "tomorrow's",
+      "start": 561.375,
+      "end": 561.813
+    },
+    {
+      "word": "single",
+      "start": 561.825,
+      "end": 562.2
+    },
+    {
+      "word": "starting",
+      "start": 562.213,
+      "end": 562.563
+    },
+    {
+      "word": "step",
+      "start": 562.575,
+      "end": 562.888
+    },
+    {
+      "word": "on",
+      "start": 562.925,
+      "end": 563.025
+    },
+    {
+      "word": "a",
+      "start": 563.038,
+      "end": 563.1
+    },
+    {
+      "word": "bright",
+      "start": 563.113,
+      "end": 563.438
+    },
+    {
+      "word": "sticky",
+      "start": 563.45,
+      "end": 563.788
+    },
+    {
+      "word": "note",
+      "start": 563.8,
+      "end": 564.075
+    },
+    {
+      "word": "before",
+      "start": 564.088,
+      "end": 564.438
+    },
+    {
+      "word": "closing",
+      "start": 564.45,
+      "end": 564.838
+    },
+    {
+      "word": "your",
+      "start": 564.85,
+      "end": 565.013
+    },
+    {
+      "word": "eyes",
+      "start": 565.025,
+      "end": 565.45
+    },
+    {
+      "word": "Set",
+      "start": 565.813,
+      "end": 566.1
+    },
+    {
+      "word": "the",
+      "start": 566.113,
+      "end": 566.188
+    },
+    {
+      "word": "stage",
+      "start": 566.2,
+      "end": 566.588
+    },
+    {
+      "word": "cleanly",
+      "start": 566.6,
+      "end": 566.988
+    },
+    {
+      "word": "once",
+      "start": 567.0,
+      "end": 567.4
+    },
+    {
+      "word": "and",
+      "start": 567.65,
+      "end": 567.738
+    },
+    {
+      "word": "tomorrow",
+      "start": 567.75,
+      "end": 568.125
+    },
+    {
+      "word": "morning",
+      "start": 568.138,
+      "end": 568.488
+    },
+    {
+      "word": "your",
+      "start": 568.5,
+      "end": 568.6
+    },
+    {
+      "word": "brain",
+      "start": 568.613,
+      "end": 569.0
+    },
+    {
+      "word": "finally",
+      "start": 569.013,
+      "end": 569.45
+    },
+    {
+      "word": "works",
+      "start": 569.463,
+      "end": 569.813
+    },
+    {
+      "word": "for",
+      "start": 569.825,
+      "end": 569.976
+    },
+    {
+      "word": "you",
+      "start": 569.988,
+      "end": 570.1
+    },
+    {
+      "word": "instead",
+      "start": 570.113,
+      "end": 570.45
+    },
+    {
+      "word": "of",
+      "start": 570.463,
+      "end": 570.525
+    },
+    {
+      "word": "against",
+      "start": 570.538,
+      "end": 570.888
+    },
+    {
+      "word": "you",
+      "start": 570.9,
+      "end": 571.063
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "label": "INTRO \u2022 THE HIDDEN GLITCH",
+      "start": 0.0,
+      "end": 46.2
+    },
+    {
+      "index": 1,
+      "label": "TRAP 01 \u2022 THE 5-MIN SNOOZE",
+      "start": 46.2,
+      "end": 108.912
+    },
+    {
+      "index": 2,
+      "label": "TRAP 02 \u2022 MORNING PHONE HIJACK",
+      "start": 108.912,
+      "end": 178.224
+    },
+    {
+      "index": 3,
+      "label": "TRAP 03 \u2022 COFFEE BEFORE WATER",
+      "start": 178.224,
+      "end": 252.888
+    },
+    {
+      "index": 4,
+      "label": "TRAP 04 \u2022 THE DOORWAY EFFECT",
+      "start": 252.888,
+      "end": 328.632
+    },
+    {
+      "index": 5,
+      "label": "TRAP 05 \u2022 THE 2-MINUTE WALL",
+      "start": 328.632,
+      "end": 407.88
+    },
+    {
+      "index": 6,
+      "label": "TRAP 06 \u2022 DECISION FATIGUE",
+      "start": 407.88,
+      "end": 484.488
+    },
+    {
+      "index": 7,
+      "label": "TRAP 07 \u2022 MIDNIGHT RESET",
+      "start": 484.488,
+      "end": 571.44
+    }
+  ]
+}
